@@ -1,5 +1,5 @@
-import { PageHeader } from "@/components/PageHeader";
+import { HomeScreen } from "@/features/home/HomeScreen";
 
 export default function HomePage() {
-  return <PageHeader title="홈" />;
+  return <HomeScreen />;
 }

@@ -3,6 +3,7 @@ export { TradingError, type TradingErrorCode } from "./errors";
 export { capIndexMoves, deriveLeveragedSeries } from "./leverage";
 export {
   calcMaxDrawdownPct,
+  calcPositionValue,
   calcReturnPct,
   calcTotalEquity,
   calcUnrealizedPnl,

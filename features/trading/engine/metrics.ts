@@ -8,6 +8,11 @@ export function calcTotalEquity(position: Position, price: number): number {
   return position.cash + price * position.qty;
 }
 
+/** 투자 중인 금액(평가 금액) = 현재 가격 × 보유 수량 */
+export function calcPositionValue(position: Position, price: number): number {
+  return price * position.qty;
+}
+
 /** 투자 비중 = 현재 가격 × 보유 수량 ÷ 총자산 (0~1) */
 export function calcWeight(position: Position, price: number): number {
   const equity = calcTotalEquity(position, price);

@@ -24,6 +24,14 @@ export function isTabActive(href: string, pathname: string | null | undefined): 
   return path === href || path.startsWith(`${href}/`);
 }
 
+/** 안전 안내 문구를 화면 안에 직접 배치하는 경로. 공통 레이아웃은 이 경로에서 문구를 다시 붙이지 않는다 (PLAN D-19) */
+export const ownDisclaimerPaths = ["/report"] as const;
+
+export function hasOwnDisclaimer(pathname: string | null | undefined): boolean {
+  const path = normalizePath(pathname);
+  return ownDisclaimerPaths.some((p) => path === p || path.startsWith(`${p}/`));
+}
+
 export function isNavHidden(pathname: string | null | undefined): boolean {
   const path = normalizePath(pathname);
   return navHiddenPaths.some((p) => path === p || path.startsWith(`${p}/`));

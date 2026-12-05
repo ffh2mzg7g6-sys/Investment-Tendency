@@ -50,6 +50,11 @@ const CONFIDENCE_LABEL: Record<Confidence["level"], string> = { LOW: "낮음", M
 
 const scored = (f: RoundFacts): RoundScores | null => (f.round.status === "SCORED" ? f.round.scores : null);
 
+/** 매수 1회 후 매도 없이 끝까지 보유 (비중을 조절하지 않았다) */
+const boughtAndHeld = (f: RoundFacts) => f.round.metrics.buyCount === 1 && f.round.metrics.sellCount === 0;
+/** 첫 매수 판단 번호 (1..5) */
+const firstBuyTurn = (f: RoundFacts) => f.round.actions.findIndex((a) => a === "BUY_50" || a === "BUY_100") + 1;
+
 /** 결과 전체 요약 */
 export const summaryTemplates: SentenceTemplate<ResultFacts>[] = [
   {
@@ -164,9 +169,18 @@ export const strengthTemplates: SentenceTemplate<RoundFacts>[] = [
     id: "strength.timing_high",
     kind: "strength",
     priority: 3,
-    when: (f) => (scored(f)?.timingScore ?? 0) >= HIGH_SCORE,
+    when: (f) => (scored(f)?.timingScore ?? 0) >= HIGH_SCORE && !boughtAndHeld(f),
     render: (f) =>
       `사후에 관찰된 가격 흐름 기준으로, 오른 턴에 비중을 높이고 내린 턴에 낮춘 정도가 매매 타이밍 점수 ${score(scored(f)!.timingScore)}으로 나타났어요.`,
+  },
+  {
+    // 비중을 조절하지 않은 라운드는 조절했다고 쓰지 않고 실제 행동을 설명한다
+    id: "strength.timing_buy_and_hold",
+    kind: "strength",
+    priority: 3,
+    when: (f) => (scored(f)?.timingScore ?? 0) >= HIGH_SCORE && boughtAndHeld(f),
+    render: (f) =>
+      `${f.typeName} 라운드에서는 ${firstBuyTurn(f)}번째 판단에 처음 매수한 뒤 끝까지 보유해 가격 흐름을 그대로 따라갔어요. 사후에 관찰된 가격 흐름 기준 매매 타이밍 점수는 ${score(scored(f)!.timingScore)}이에요.`,
   },
   {
     id: "strength.low_drop_exposure",

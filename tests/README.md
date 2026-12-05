@@ -10,4 +10,8 @@ Vitest 테스트. `npm run test`로 실행한다.
 - `storage.test.ts`: 저장소 (손상 JSON·형식 오류·스키마 불일치·새 버전 데이터 → 해당 키만 초기화, 단계별 마이그레이션, backend 예외) (STEP 4)
 - `play-session.test.ts`: 진단 세션 (4라운드 계획·직전 시나리오 회피, 화면·store에 미래 가격·뉴스 없음, 새로고침 후 같은 턴·가격, 매수 연타 1회 체결, 20턴 완주 → 진단 기록 저장) (STEP 4)
 
+- `report.test.ts`: 결과 리포트 (같은 시나리오·시드에서 매수 후 보유 / 전부 관망 / 섞어서 자동 플레이 → 결과가 서로 다름, 전부 관망은 대표 성향 미선정, 점수는 저장된 결과 그대로, 문구 원칙, 프리미엄 잠금 함수, store로 재도전 후 이전 리포트 다시 열기·유형별 점수 변화) (STEP 5)
+
+같은 세 가지 자동 플레이 결과는 `npm run autoplay [-- 시드]`(`scripts/autoplay-report.ts`)로 나란히 출력해 볼 수 있다.
+
 데이터 품질(변동폭, 신호-가격 불일치, 뉴스 문구 재사용, 비교 경로 수익률 쏠림)은 `npm run validate`(`scripts/validate-scenarios.ts`)가 따로 검사한다.

@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
-import { isNavHidden, normalizePath } from "@/config/navigation";
+import { hasOwnDisclaimer, isNavHidden, normalizePath } from "@/config/navigation";
 import { hydrateStores, useUiStore } from "@/stores";
 import { BottomNav } from "./BottomNav";
 import { Disclaimer } from "./Disclaimer";
@@ -31,7 +31,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <div className="mx-auto flex min-h-dvh w-full max-w-app flex-col bg-surface">
       <main className={`flex flex-1 flex-col ${showNav ? "pb-safe-nav" : "pb-safe"}`}>
         <div className="flex-1">{children}</div>
-        {showNav && <Disclaimer className="px-5 pt-10 pb-6" />}
+        {showNav && !hasOwnDisclaimer(pathname) && <Disclaimer className="px-5 pt-10 pb-6" />}
       </main>
       {showNav && <BottomNav />}
       <ToastHost />

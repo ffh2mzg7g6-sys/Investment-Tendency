@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { LoadingBlock } from "@/components/States";
-import { ReportSummary } from "@/features/report/ReportSummary";
+import { ReportScreen } from "@/features/report/ReportScreen";
 
 export const metadata: Metadata = { title: "진단 결과 | 나의 투자 강점 찾기" };
 
@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "진단 결과 | 나의 투자 강점
 export default function ReportPage() {
   return (
     <Suspense fallback={<LoadingBlock className="px-5 pt-8" />}>
-      <ReportSummary />
+      <ReportScreen />
     </Suspense>
   );
 }

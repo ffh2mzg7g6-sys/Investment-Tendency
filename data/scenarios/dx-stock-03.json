@@ -1,0 +1,65 @@
+{
+  "scenarioId": "dx-stock-03",
+  "scenarioVersion": 1,
+  "scenarioType": "stock",
+  "pool": "diagnosis",
+  "title": "식품 기업의 발표 주간",
+  "description": "실적 부진으로 밀리다가 신제품 소식 이후 되돌아 오르는 반전장",
+  "difficulty": 3,
+  "pattern": "reversal",
+  "assetName": "가상 식품기업 C",
+  "productType": "개별 주식",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 20068, "high": 20255, "low": 20037, "close": 20108, "volume": 555500 },
+    { "open": 20133, "high": 20222, "low": 20078, "close": 20123, "volume": 652800 },
+    { "open": 20142, "high": 20178, "low": 20035, "close": 20095, "volume": 685500 },
+    { "open": 20064, "high": 20228, "low": 19922, "close": 20116, "volume": 755800 },
+    { "open": 20127, "high": 20295, "low": 20057, "close": 20246, "volume": 622800 },
+    { "open": 20227, "high": 20302, "low": 20137, "close": 20252, "volume": 569900 },
+    { "open": 20280, "high": 20413, "low": 20200, "close": 20351, "volume": 762500 },
+    { "open": 20345, "high": 20468, "low": 20315, "close": 20382, "volume": 663600 },
+    { "open": 20364, "high": 20483, "low": 20211, "close": 20297, "volume": 650900 },
+    { "open": 20295, "high": 20395, "low": 19956, "close": 20042, "volume": 802400 },
+    { "open": 20058, "high": 20099, "low": 19869, "close": 19939, "volume": 580000 },
+    { "open": 19912, "high": 19991, "low": 19814, "close": 19889, "volume": 705800 },
+    { "open": 19898, "high": 19984, "low": 19553, "close": 19698, "volume": 689900 },
+    { "open": 19712, "high": 19757, "low": 19347, "close": 19443, "volume": 825200 },
+    { "open": 19475, "high": 19556, "low": 19137, "close": 19173, "volume": 616500 },
+    { "open": 19188, "high": 19324, "low": 18879, "close": 18953, "volume": 711000 },
+    { "open": 18975, "high": 19150, "low": 18846, "close": 19006, "volume": 755600 },
+    { "open": 18989, "high": 19130, "low": 18612, "close": 18733, "volume": 702600 },
+    { "open": 18737, "high": 18822, "low": 18584, "close": 18666, "volume": 802800 },
+    { "open": 18666, "high": 18802, "low": 18347, "close": 18347, "volume": 796700 }
+  ],
+  "turns": [
+    { "open": 18347, "high": 18396, "low": 18141, "close": 18300, "volume": 816900,
+      "news": [
+        { "id": "dx-stock-03-t0-n1", "text": "분기 실적이 시장 예상에 못 미쳤습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 17791, "high": 17885, "low": 16952, "close": 17019, "volume": 1279000,
+      "news": [
+        { "id": "dx-stock-03-t1-n1", "text": "기업의 신규 공급 계약이 발표되었습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 16657, "high": 16874, "low": 16103, "close": 16168, "volume": 1132600,
+      "news": [
+        { "id": "dx-stock-03-t2-n1", "text": "새 경영진이 선임되었다는 소식이 전해졌습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 16300, "high": 16632, "low": 16150, "close": 16491, "volume": 942300,
+      "news": [
+        { "id": "dx-stock-03-t3-n1", "text": "새 제품의 출시 일정이 공개되었습니다.", "signal": "positive" },
+        { "id": "dx-stock-03-t3-n2", "text": "거래량이 평소보다 크게 늘었습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 16923, "high": 18047, "low": 16637, "close": 17975, "volume": 1401700,
+      "news": [
+        { "id": "dx-stock-03-t4-n1", "text": "최근 많이 오른 만큼 이익을 챙기려는 매도 주문이 나오고 있습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 18353, "high": 19206, "low": 18243, "close": 19054, "volume": 1086800, "news": [] }
+  ],
+  "variation": { "min": 0.8, "max": 1.2 }
+}

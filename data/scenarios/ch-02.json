@@ -1,0 +1,66 @@
+{
+  "scenarioId": "ch-02",
+  "scenarioVersion": 1,
+  "scenarioType": "leverage",
+  "pool": "challenge",
+  "title": "겨울철 지수 시장",
+  "description": "하락 뒤 바닥을 다지고 오르는 반전장",
+  "difficulty": 2,
+  "pattern": "reversal",
+  "assetName": "가상지수 2배 상품",
+  "productType": "지수 2배 레버리지 상품",
+  "leverageMultiplier": 2,
+  "underlying": {
+    "preHistory": [
+      { "open": 2007.29, "high": 2013.42, "low": 2001.96, "close": 2007.39, "volume": 2765000 },
+      { "open": 2006.17, "high": 2017.76, "low": 1999.45, "close": 2010.23, "volume": 2789200 },
+      { "open": 2011.41, "high": 2017.6, "low": 2006.34, "close": 2010.59, "volume": 3151300 },
+      { "open": 2008.85, "high": 2025.74, "low": 2001.18, "close": 2018.76, "volume": 3021900 },
+      { "open": 2020.57, "high": 2035.04, "low": 2017.06, "close": 2028.46, "volume": 2765500 },
+      { "open": 2029.04, "high": 2030.71, "low": 2021.87, "close": 2029.36, "volume": 3457900 },
+      { "open": 2028.98, "high": 2039.66, "low": 2024.48, "close": 2034.82, "volume": 3047800 },
+      { "open": 2035.72, "high": 2042.73, "low": 2022.26, "close": 2024.71, "volume": 2891200 },
+      { "open": 2023.41, "high": 2028.27, "low": 2021.31, "close": 2023.62, "volume": 2300900 },
+      { "open": 2025.3, "high": 2029.2, "low": 2021.37, "close": 2024.66, "volume": 3419500 },
+      { "open": 2023.71, "high": 2029.73, "low": 2011.16, "close": 2016.06, "volume": 2695000 },
+      { "open": 2017.11, "high": 2023.55, "low": 2000.08, "close": 2006.09, "volume": 3467500 },
+      { "open": 2007.63, "high": 2010.9, "low": 1996.67, "close": 1999.41, "volume": 3315900 },
+      { "open": 1998.61, "high": 2002.48, "low": 1989.95, "close": 1995.8, "volume": 3361400 },
+      { "open": 1996.14, "high": 2001.07, "low": 1986.19, "close": 1992.7, "volume": 2592600 },
+      { "open": 1992.61, "high": 1994.63, "low": 1985.74, "close": 1990.03, "volume": 2389500 },
+      { "open": 1989.34, "high": 1995.31, "low": 1971.09, "close": 1975.6, "volume": 3586800 },
+      { "open": 1977.35, "high": 1984.32, "low": 1970.99, "close": 1976.4, "volume": 3332200 },
+      { "open": 1976.63, "high": 1985.91, "low": 1972.13, "close": 1981.46, "volume": 2959300 },
+      { "open": 1980.45, "high": 1983.22, "low": 1961.55, "close": 1961.62, "volume": 3581600 }
+    ],
+    "turns": [
+      { "open": 1961.62, "high": 1966.28, "low": 1950.8, "close": 1960, "volume": 3569900,
+        "news": [
+          { "id": "ch-02-t0-n1", "text": "해외 투자자들의 매도가 이어지고 있습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 1935.91, "high": 1946.08, "low": 1891.14, "close": 1901.2, "volume": 3666800,
+        "news": [
+          { "id": "ch-02-t1-n1", "text": "중앙은행이 금리를 내릴 수 있다는 기대가 커졌습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 1885.21, "high": 1891.16, "low": 1845.36, "close": 1853.67, "volume": 3754200,
+        "news": [
+          { "id": "ch-02-t2-n1", "text": "내일 중요한 경제지표 발표가 예정되어 있습니다.", "signal": "uncertain" }
+        ]
+      },
+      { "open": 1875.15, "high": 1928.37, "low": 1861.81, "close": 1918.55, "volume": 4339200,
+        "news": [
+          { "id": "ch-02-t3-n1", "text": "고용 지표가 예상보다 좋게 나왔습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 1939.13, "high": 1985.92, "low": 1927.76, "close": 1976.11, "volume": 4202300,
+        "news": [
+          { "id": "ch-02-t4-n1", "text": "소비 심리 지표가 좋아졌습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 1968.61, "high": 1976.84, "low": 1943.65, "close": 1946.47, "volume": 3736200, "news": [] }
+    ]
+  },
+  "variation": { "min": 0.8, "max": 1.2 }
+}

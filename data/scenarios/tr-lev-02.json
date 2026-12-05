@@ -1,0 +1,66 @@
+{
+  "scenarioId": "tr-lev-02",
+  "scenarioVersion": 1,
+  "scenarioType": "leverage",
+  "pool": "training",
+  "title": "추세 판단 연습 2",
+  "description": "하루 단위로 크게 오르내리는 급등락장. 2배 상품의 변동성 끌림을 체험한다",
+  "difficulty": 3,
+  "pattern": "spike",
+  "assetName": "가상지수 2배 상품",
+  "productType": "지수 2배 레버리지 상품",
+  "leverageMultiplier": 2,
+  "underlying": {
+    "preHistory": [
+      { "open": 2059.73, "high": 2068.59, "low": 2056.98, "close": 2066.4, "volume": 2706100 },
+      { "open": 2065.38, "high": 2072.82, "low": 2063.03, "close": 2066.62, "volume": 3852300 },
+      { "open": 2064.97, "high": 2069.07, "low": 2057.61, "close": 2059.97, "volume": 3967600 },
+      { "open": 2060.24, "high": 2078.16, "low": 2057.2, "close": 2071.54, "volume": 3420900 },
+      { "open": 2071.91, "high": 2083.84, "low": 2070.55, "close": 2082.02, "volume": 3988500 },
+      { "open": 2080.67, "high": 2082.05, "low": 2067.23, "close": 2072.41, "volume": 3143700 },
+      { "open": 2073, "high": 2084.62, "low": 2069.12, "close": 2079.89, "volume": 2893900 },
+      { "open": 2079.77, "high": 2084.86, "low": 2063.71, "close": 2068.08, "volume": 3078500 },
+      { "open": 2067.76, "high": 2072.54, "low": 2044.14, "close": 2051.93, "volume": 4152100 },
+      { "open": 2050.19, "high": 2058.05, "low": 2048.73, "close": 2050.78, "volume": 2878600 },
+      { "open": 2051.74, "high": 2058.24, "low": 2038.42, "close": 2040.62, "volume": 3713800 },
+      { "open": 2039.57, "high": 2060.24, "low": 2035.56, "close": 2053.59, "volume": 3884600 },
+      { "open": 2054.5, "high": 2065.04, "low": 2051.44, "close": 2062.45, "volume": 3501600 },
+      { "open": 2060.58, "high": 2069.76, "low": 2054.5, "close": 2067.43, "volume": 3087900 },
+      { "open": 2066.88, "high": 2068.67, "low": 2056.36, "close": 2059.71, "volume": 3282300 },
+      { "open": 2061.84, "high": 2067.15, "low": 2042.55, "close": 2045.88, "volume": 3554900 },
+      { "open": 2047.15, "high": 2050.12, "low": 2029.36, "close": 2034.58, "volume": 3427600 },
+      { "open": 2035.67, "high": 2043.43, "low": 2030.56, "close": 2039.45, "volume": 4043400 },
+      { "open": 2040.68, "high": 2054.15, "low": 2035.81, "close": 2048.84, "volume": 3183000 },
+      { "open": 2049.2, "high": 2080.85, "low": 2043.48, "close": 2080.85, "volume": 2983000 }
+    ],
+    "turns": [
+      { "open": 2080.85, "high": 2086.78, "low": 2076.25, "close": 2080, "volume": 3820200,
+        "news": [
+          { "id": "tr-lev-02-t0-n1", "text": "중앙은행이 금리를 내릴 수 있다는 기대가 커졌습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2139.44, "high": 2220.59, "low": 2128.97, "close": 2204.8, "volume": 5453300,
+        "news": [
+          { "id": "tr-lev-02-t1-n1", "text": "고용 지표가 예상보다 좋게 나왔습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2178.54, "high": 2187.32, "low": 2044, "close": 2050.46, "volume": 5618600,
+        "news": [
+          { "id": "tr-lev-02-t2-n1", "text": "해외 투자자들의 매도가 이어지고 있습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2094.61, "high": 2170.38, "low": 2077.22, "close": 2152.98, "volume": 5483000,
+        "news": [
+          { "id": "tr-lev-02-t3-n1", "text": "해외 시장의 가격 변동이 커지고 있습니다.", "signal": "uncertain" }
+        ]
+      },
+      { "open": 2124.03, "high": 2140.97, "low": 2009.55, "close": 2023.8, "volume": 5869000,
+        "news": [
+          { "id": "tr-lev-02-t4-n1", "text": "물가 상승률이 예상보다 높게 나왔습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2046.89, "high": 2111.72, "low": 2032.24, "close": 2104.75, "volume": 5057900, "news": [] }
+    ]
+  },
+  "variation": { "min": 0.8, "max": 1.2 }
+}

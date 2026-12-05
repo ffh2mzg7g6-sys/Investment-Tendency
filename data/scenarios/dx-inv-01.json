@@ -1,0 +1,66 @@
+{
+  "scenarioId": "dx-inv-01",
+  "scenarioVersion": 1,
+  "scenarioType": "inverse",
+  "pool": "diagnosis",
+  "title": "1분기 말 지수 시장",
+  "description": "고점을 만든 뒤 경제지표 부진으로 내려가는 하락 전환장",
+  "difficulty": 1,
+  "pattern": "down",
+  "assetName": "가상지수 인버스 상품",
+  "productType": "지수 -1배 인버스 상품",
+  "leverageMultiplier": -1,
+  "underlying": {
+    "preHistory": [
+      { "open": 2592.02, "high": 2597.03, "low": 2583.53, "close": 2585.81, "volume": 3876400 },
+      { "open": 2584.57, "high": 2606.04, "low": 2577.23, "close": 2599.99, "volume": 3946800 },
+      { "open": 2600.76, "high": 2604.99, "low": 2593.65, "close": 2598.72, "volume": 3388600 },
+      { "open": 2600.63, "high": 2619.15, "low": 2595.84, "close": 2616.2, "volume": 3981300 },
+      { "open": 2615.88, "high": 2624.1, "low": 2611.2, "close": 2616.68, "volume": 2727000 },
+      { "open": 2614.83, "high": 2621.97, "low": 2608.3, "close": 2612.39, "volume": 3070200 },
+      { "open": 2610.68, "high": 2615.88, "low": 2602.99, "close": 2609.51, "volume": 3518100 },
+      { "open": 2611.48, "high": 2629.24, "low": 2608.99, "close": 2626.58, "volume": 3333300 },
+      { "open": 2625.31, "high": 2635.26, "low": 2619.62, "close": 2632.26, "volume": 3927000 },
+      { "open": 2633.66, "high": 2649.44, "low": 2627.03, "close": 2643.76, "volume": 3326500 },
+      { "open": 2645.97, "high": 2650.77, "low": 2634.18, "close": 2638.46, "volume": 2872500 },
+      { "open": 2636.61, "high": 2639.51, "low": 2617.29, "close": 2625.44, "volume": 3751000 },
+      { "open": 2626.5, "high": 2632.59, "low": 2609.11, "close": 2615.87, "volume": 3039900 },
+      { "open": 2613.88, "high": 2626.89, "low": 2608.48, "close": 2623.66, "volume": 2982000 },
+      { "open": 2625.69, "high": 2632.34, "low": 2618.4, "close": 2621.4, "volume": 3488300 },
+      { "open": 2622.08, "high": 2628.92, "low": 2606.26, "close": 2612.8, "volume": 3306000 },
+      { "open": 2611.76, "high": 2614.96, "low": 2603.39, "close": 2608.44, "volume": 3180000 },
+      { "open": 2609.08, "high": 2630.93, "low": 2603.9, "close": 2622.99, "volume": 3045500 },
+      { "open": 2621.58, "high": 2630.2, "low": 2607.55, "close": 2610.43, "volume": 3250800 },
+      { "open": 2608.59, "high": 2630.1, "low": 2602.61, "close": 2630.1, "volume": 4036200 }
+    ],
+    "turns": [
+      { "open": 2630.1, "high": 2640.55, "low": 2617.39, "close": 2630, "volume": 3528500,
+        "news": [
+          { "id": "dx-inv-01-t0-n1", "text": "내일 중요한 경제지표 발표가 예정되어 있습니다.", "signal": "uncertain" }
+        ]
+      },
+      { "open": 2598.25, "high": 2606.82, "low": 2559.13, "close": 2564.25, "volume": 4954700,
+        "news": [
+          { "id": "dx-inv-01-t1-n1", "text": "제조업 경기 지표가 기준선 아래로 내려갔습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2514.22, "high": 2524.57, "low": 2447.54, "close": 2461.68, "volume": 5000700,
+        "news": [
+          { "id": "dx-inv-01-t2-n1", "text": "경기가 둔화될 수 있다는 우려가 커지고 있습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2489.19, "high": 2565.05, "low": 2476.26, "close": 2547.84, "volume": 4824000,
+        "news": [
+          { "id": "dx-inv-01-t3-n1", "text": "금리가 더 오를 수 있다는 전망이 나왔습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2509.69, "high": 2525.3, "low": 2458.79, "close": 2471.4, "volume": 5350700,
+        "news": [
+          { "id": "dx-inv-01-t4-n1", "text": "해외 투자자들의 매수가 이어지고 있습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2484.25, "high": 2540.76, "low": 2471.64, "close": 2533.18, "volume": 4210200, "news": [] }
+    ]
+  },
+  "variation": { "min": 0.8, "max": 1.2 }
+}

@@ -1,0 +1,66 @@
+{
+  "scenarioId": "tr-inv-02",
+  "scenarioVersion": 1,
+  "scenarioType": "inverse",
+  "pool": "training",
+  "title": "위험 관리 연습 2",
+  "description": "오르다가 고점을 만들고 하락으로 돌아서는 반전장",
+  "difficulty": 2,
+  "pattern": "reversal",
+  "assetName": "가상지수 인버스 상품",
+  "productType": "지수 -1배 인버스 상품",
+  "leverageMultiplier": -1,
+  "underlying": {
+    "preHistory": [
+      { "open": 2314.16, "high": 2323.43, "low": 2311.51, "close": 2314.73, "volume": 3123300 },
+      { "open": 2315.55, "high": 2326.83, "low": 2307.07, "close": 2321.97, "volume": 3516800 },
+      { "open": 2322.37, "high": 2323.9, "low": 2305.78, "close": 2312.51, "volume": 2710700 },
+      { "open": 2312.97, "high": 2320.36, "low": 2305.44, "close": 2310.06, "volume": 3438200 },
+      { "open": 2310.33, "high": 2318.03, "low": 2306.8, "close": 2308.75, "volume": 3024200 },
+      { "open": 2309, "high": 2323.45, "low": 2305.19, "close": 2319.89, "volume": 3129100 },
+      { "open": 2319.78, "high": 2327.8, "low": 2315.51, "close": 2323.45, "volume": 2579200 },
+      { "open": 2325.02, "high": 2342.78, "low": 2319.68, "close": 2333.96, "volume": 3211600 },
+      { "open": 2332.92, "high": 2352, "low": 2330.15, "close": 2347.97, "volume": 3690200 },
+      { "open": 2349.63, "high": 2359.29, "low": 2343.3, "close": 2352.95, "volume": 3231500 },
+      { "open": 2352.55, "high": 2368.16, "low": 2350.41, "close": 2359.91, "volume": 3268800 },
+      { "open": 2358.65, "high": 2373.44, "low": 2353.68, "close": 2366.19, "volume": 3303300 },
+      { "open": 2368.26, "high": 2382.15, "low": 2361.8, "close": 2376.84, "volume": 2965200 },
+      { "open": 2377.07, "high": 2381.06, "low": 2363.4, "close": 2369.25, "volume": 2851000 },
+      { "open": 2370.16, "high": 2376.2, "low": 2356.81, "close": 2362.35, "volume": 2627700 },
+      { "open": 2360.65, "high": 2367.26, "low": 2357.75, "close": 2361.99, "volume": 2645200 },
+      { "open": 2362.45, "high": 2383.97, "low": 2359.37, "close": 2375.26, "volume": 2587600 },
+      { "open": 2377.11, "high": 2391.2, "low": 2371.3, "close": 2388.14, "volume": 3508800 },
+      { "open": 2386.7, "high": 2399.71, "low": 2384.03, "close": 2391.61, "volume": 2448200 },
+      { "open": 2389.94, "high": 2403.7, "low": 2380.55, "close": 2403.7, "volume": 2514300 }
+    ],
+    "turns": [
+      { "open": 2403.7, "high": 2412.27, "low": 2392.13, "close": 2400, "volume": 3145500,
+        "news": [
+          { "id": "tr-inv-02-t0-n1", "text": "경기가 회복될 것이라는 기대감이 커지고 있습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2409.59, "high": 2459.56, "low": 2402.75, "close": 2448, "volume": 3452800,
+        "news": [
+          { "id": "tr-inv-02-t1-n1", "text": "물가 상승률이 예상보다 높게 나왔습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2474.04, "high": 2531.15, "low": 2466.94, "close": 2521.44, "volume": 4250300,
+        "news": [
+          { "id": "tr-inv-02-t2-n1", "text": "해외 투자자들의 매수가 이어지고 있습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2500.04, "high": 2508.42, "low": 2408.44, "close": 2420.58, "volume": 4167200,
+        "news": [
+          { "id": "tr-inv-02-t3-n1", "text": "내일 중요한 경제지표 발표가 예정되어 있습니다.", "signal": "uncertain" }
+        ]
+      },
+      { "open": 2403.42, "high": 2410.09, "low": 2331.45, "close": 2335.86, "volume": 4533100,
+        "news": [
+          { "id": "tr-inv-02-t4-n1", "text": "해외 투자자들의 매도가 이어지고 있습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2350.71, "high": 2376.05, "low": 2342.11, "close": 2370.9, "volume": 3276400, "news": [] }
+    ]
+  },
+  "variation": { "min": 0.8, "max": 1.2 }
+}

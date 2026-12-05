@@ -1,0 +1,66 @@
+{
+  "scenarioId": "dx-lev-03",
+  "scenarioVersion": 1,
+  "scenarioType": "leverage",
+  "pool": "diagnosis",
+  "title": "가을철 지수 시장",
+  "description": "오르내림을 반복해 지수는 제자리인데 2배 상품은 손실이 나기 쉬운 횡보장",
+  "difficulty": 3,
+  "pattern": "sideways",
+  "assetName": "가상지수 2배 상품",
+  "productType": "지수 2배 레버리지 상품",
+  "leverageMultiplier": 2,
+  "underlying": {
+    "preHistory": [
+      { "open": 1809.73, "high": 1813.04, "low": 1800.53, "close": 1804.79, "volume": 3392400 },
+      { "open": 1803.59, "high": 1807.5, "low": 1790.53, "close": 1796.43, "volume": 3177100 },
+      { "open": 1798.22, "high": 1800.29, "low": 1781.7, "close": 1787.71, "volume": 3404100 },
+      { "open": 1789.06, "high": 1802.2, "low": 1782.27, "close": 1795.78, "volume": 3253200 },
+      { "open": 1795.97, "high": 1810.57, "low": 1794.7, "close": 1806.49, "volume": 3244800 },
+      { "open": 1805.33, "high": 1812.16, "low": 1791.36, "close": 1793.96, "volume": 2981000 },
+      { "open": 1795.77, "high": 1801.86, "low": 1780.72, "close": 1787.18, "volume": 3398800 },
+      { "open": 1788.07, "high": 1792.65, "low": 1778.85, "close": 1781.86, "volume": 3213500 },
+      { "open": 1783.66, "high": 1792.96, "low": 1780.64, "close": 1790.17, "volume": 3386500 },
+      { "open": 1791.3, "high": 1799.53, "low": 1785.85, "close": 1797.88, "volume": 2400500 },
+      { "open": 1796.28, "high": 1811.63, "low": 1791.4, "close": 1806.51, "volume": 2724700 },
+      { "open": 1807.11, "high": 1812.96, "low": 1795.61, "close": 1799.35, "volume": 2268400 },
+      { "open": 1798.11, "high": 1801.06, "low": 1792.49, "close": 1794.09, "volume": 2418600 },
+      { "open": 1795.66, "high": 1804.62, "low": 1794.41, "close": 1802.41, "volume": 3075400 },
+      { "open": 1803.63, "high": 1819.32, "low": 1801.69, "close": 1814.22, "volume": 2844700 },
+      { "open": 1814.44, "high": 1826.83, "low": 1812.43, "close": 1820.43, "volume": 3182000 },
+      { "open": 1821.18, "high": 1835.79, "low": 1819.73, "close": 1832.93, "volume": 3386700 },
+      { "open": 1834.7, "high": 1849.23, "low": 1832.07, "close": 1843.27, "volume": 2723600 },
+      { "open": 1845.09, "high": 1851.27, "low": 1841.09, "close": 1849.95, "volume": 3232100 },
+      { "open": 1850.94, "high": 1867.02, "low": 1844.94, "close": 1866.42, "volume": 3227300 }
+    ],
+    "turns": [
+      { "open": 1866.42, "high": 1874.15, "low": 1864.49, "close": 1870, "volume": 2837600,
+        "news": [
+          { "id": "dx-lev-03-t0-n1", "text": "중앙은행이 금리를 내릴 수 있다는 기대가 커졌습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 1894.67, "high": 1955.84, "low": 1883.19, "close": 1944.8, "volume": 4251900,
+        "news": [
+          { "id": "dx-lev-03-t1-n1", "text": "고용 지표가 예상보다 좋게 나왔습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 1924.1, "high": 1930.26, "low": 1874.25, "close": 1876.73, "volume": 4434400,
+        "news": [
+          { "id": "dx-lev-03-t2-n1", "text": "제조업 경기 지표가 기준선 아래로 내려갔습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 1900.01, "high": 1935.76, "low": 1887.68, "close": 1933.03, "volume": 4128800,
+        "news": [
+          { "id": "dx-lev-03-t3-n1", "text": "해외 시장의 가격 변동이 커지고 있습니다.", "signal": "uncertain" }
+        ]
+      },
+      { "open": 1915.96, "high": 1922.33, "low": 1842.16, "close": 1855.71, "volume": 4612000,
+        "news": [
+          { "id": "dx-lev-03-t4-n1", "text": "물가 상승률이 예상보다 높게 나왔습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 1860.51, "high": 1876.01, "low": 1858.15, "close": 1874.27, "volume": 3014900, "news": [] }
+    ]
+  },
+  "variation": { "min": 0.8, "max": 1.2 }
+}

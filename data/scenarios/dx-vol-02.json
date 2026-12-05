@@ -1,0 +1,64 @@
+{
+  "scenarioId": "dx-vol-02",
+  "scenarioVersion": 1,
+  "scenarioType": "volatility",
+  "pool": "diagnosis",
+  "title": "금리 발표를 앞둔 지수 시장",
+  "description": "금리 결정 전 불안으로 밀렸다가 결과 발표 후 크게 되돌리는 반전장",
+  "difficulty": 3,
+  "pattern": "reversal",
+  "assetName": "가상지수 추종 상품",
+  "productType": "개별 주식",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 12379, "high": 12437, "low": 12319, "close": 12349, "volume": 2190500 },
+    { "open": 12338, "high": 12375, "low": 12240, "close": 12319, "volume": 2181900 },
+    { "open": 12308, "high": 12394, "low": 12246, "close": 12375, "volume": 2415300 },
+    { "open": 12384, "high": 12433, "low": 12258, "close": 12332, "volume": 2014200 },
+    { "open": 12343, "high": 12422, "low": 12287, "close": 12337, "volume": 1972200 },
+    { "open": 12339, "high": 12409, "low": 12263, "close": 12282, "volume": 1863400 },
+    { "open": 12284, "high": 12347, "low": 12153, "close": 12238, "volume": 1914900 },
+    { "open": 12227, "high": 12397, "low": 12193, "close": 12312, "volume": 2297000 },
+    { "open": 12301, "high": 12368, "low": 12218, "close": 12234, "volume": 2380800 },
+    { "open": 12236, "high": 12365, "low": 12147, "close": 12303, "volume": 1763400 },
+    { "open": 12305, "high": 12359, "low": 12272, "close": 12341, "volume": 2373400 },
+    { "open": 12331, "high": 12418, "low": 12247, "close": 12384, "volume": 1964700 },
+    { "open": 12380, "high": 12459, "low": 12239, "close": 12303, "volume": 2462000 },
+    { "open": 12296, "high": 12349, "low": 12254, "close": 12289, "volume": 1687600 },
+    { "open": 12282, "high": 12367, "low": 12235, "close": 12273, "volume": 2218400 },
+    { "open": 12281, "high": 12329, "low": 12160, "close": 12242, "volume": 1717600 },
+    { "open": 12246, "high": 12399, "low": 12204, "close": 12319, "volume": 2594600 },
+    { "open": 12332, "high": 12409, "low": 12276, "close": 12359, "volume": 2298000 },
+    { "open": 12353, "high": 12508, "low": 12289, "close": 12414, "volume": 1822000 },
+    { "open": 12413, "high": 12492, "low": 12243, "close": 12408, "volume": 2076800 }
+  ],
+  "turns": [
+    { "open": 12408, "high": 12464, "low": 12282, "close": 12400, "volume": 2513700,
+      "news": [
+        { "id": "dx-vol-02-t0-n1", "text": "중앙은행의 금리 결정 발표를 앞두고 있습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 12272, "high": 12334, "low": 11873, "close": 12028, "volume": 2797000,
+      "news": [
+        { "id": "dx-vol-02-t1-n1", "text": "금리가 더 오를 수 있다는 전망이 나왔습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 11832, "high": 12013, "low": 11119, "close": 11306, "volume": 3908800,
+      "news": [
+        { "id": "dx-vol-02-t2-n1", "text": "발표된 수치가 시장 예상과 거의 같았습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 11563, "high": 12575, "low": 11436, "close": 12437, "volume": 4259200,
+      "news": [
+        { "id": "dx-vol-02-t3-n1", "text": "중앙은행이 금리를 내릴 수 있다는 기대가 커졌습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 12553, "high": 13067, "low": 12488, "close": 12934, "volume": 3195600,
+      "news": [
+        { "id": "dx-vol-02-t4-n1", "text": "소비 심리 지표가 좋아졌습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 12766, "high": 12921, "low": 12116, "close": 12287, "volume": 3694300, "news": [] }
+  ],
+  "variation": { "min": 0.8, "max": 1.2 }
+}

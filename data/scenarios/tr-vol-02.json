@@ -1,0 +1,65 @@
+{
+  "scenarioId": "tr-vol-02",
+  "scenarioVersion": 1,
+  "scenarioType": "volatility",
+  "pool": "training",
+  "title": "타이밍 연습 2",
+  "description": "경제지표 발표마다 크게 흔들리지만 제자리로 돌아오는 횡보장",
+  "difficulty": 2,
+  "pattern": "sideways",
+  "assetName": "가상지수 추종 상품",
+  "productType": "개별 주식",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 11752, "high": 11820, "low": 11666, "close": 11735, "volume": 2270300 },
+    { "open": 11746, "high": 11790, "low": 11642, "close": 11662, "volume": 2262500 },
+    { "open": 11656, "high": 11743, "low": 11537, "close": 11577, "volume": 1655000 },
+    { "open": 11582, "high": 11668, "low": 11517, "close": 11536, "volume": 2140100 },
+    { "open": 11531, "high": 11685, "low": 11459, "close": 11608, "volume": 2283500 },
+    { "open": 11620, "high": 11720, "low": 11592, "close": 11648, "volume": 1725400 },
+    { "open": 11656, "high": 11698, "low": 11628, "close": 11648, "volume": 2228300 },
+    { "open": 11654, "high": 11697, "low": 11576, "close": 11631, "volume": 1966000 },
+    { "open": 11626, "high": 11705, "low": 11568, "close": 11598, "volume": 1845500 },
+    { "open": 11596, "high": 11655, "low": 11472, "close": 11512, "volume": 2016700 },
+    { "open": 11512, "high": 11584, "low": 11422, "close": 11503, "volume": 2174900 },
+    { "open": 11503, "high": 11588, "low": 11442, "close": 11519, "volume": 1711900 },
+    { "open": 11505, "high": 11566, "low": 11420, "close": 11519, "volume": 2276000 },
+    { "open": 11524, "high": 11571, "low": 11430, "close": 11508, "volume": 1614900 },
+    { "open": 11496, "high": 11627, "low": 11424, "close": 11592, "volume": 1835400 },
+    { "open": 11605, "high": 11687, "low": 11576, "close": 11645, "volume": 2147600 },
+    { "open": 11634, "high": 11739, "low": 11580, "close": 11698, "volume": 2154200 },
+    { "open": 11698, "high": 11785, "low": 11639, "close": 11751, "volume": 2167900 },
+    { "open": 11759, "high": 11801, "low": 11665, "close": 11720, "volume": 1819200 },
+    { "open": 11730, "high": 11778, "low": 11695, "close": 11762, "volume": 1942100 }
+  ],
+  "turns": [
+    { "open": 11762, "high": 11871, "low": 11708, "close": 11800, "volume": 2135300,
+      "news": [
+        { "id": "tr-vol-02-t0-n1", "text": "내일 중요한 경제지표 발표가 예정되어 있습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 12120, "high": 12863, "low": 11939, "close": 12626, "volume": 3309200,
+      "news": [
+        { "id": "tr-vol-02-t1-n1", "text": "고용 지표가 예상보다 좋게 나왔습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 12450, "high": 12517, "low": 11463, "close": 11616, "volume": 3514700,
+      "news": [
+        { "id": "tr-vol-02-t2-n1", "text": "물가 상승률이 예상보다 높게 나왔습니다.", "signal": "negative" },
+        { "id": "tr-vol-02-t2-n2", "text": "발표된 수치가 시장 예상과 거의 같았습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 11838, "high": 12451, "low": 11716, "close": 12313, "volume": 3396800,
+      "news": [
+        { "id": "tr-vol-02-t3-n1", "text": "금리가 더 오를 수 있다는 전망이 나왔습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 12053, "high": 12141, "low": 11305, "close": 11451, "volume": 3383200,
+      "news": [
+        { "id": "tr-vol-02-t4-n1", "text": "중앙은행의 금리 결정 발표를 앞두고 있습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 11597, "high": 11918, "low": 11519, "close": 11795, "volume": 2405000, "news": [] }
+  ],
+  "variation": { "min": 0.8, "max": 1.2 }
+}

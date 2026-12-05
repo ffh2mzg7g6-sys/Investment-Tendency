@@ -1,0 +1,66 @@
+{
+  "scenarioId": "tr-inv-01",
+  "scenarioVersion": 1,
+  "scenarioType": "inverse",
+  "pool": "training",
+  "title": "위험 관리 연습 1",
+  "description": "제조업 부진과 금리 우려로 내려가는 하락장",
+  "difficulty": 1,
+  "pattern": "down",
+  "assetName": "가상지수 인버스 상품",
+  "productType": "지수 -1배 인버스 상품",
+  "leverageMultiplier": -1,
+  "underlying": {
+    "preHistory": [
+      { "open": 2515.31, "high": 2530.03, "low": 2512.69, "close": 2522.36, "volume": 2569900 },
+      { "open": 2520.6, "high": 2542.46, "low": 2513.14, "close": 2536.08, "volume": 2929700 },
+      { "open": 2536.74, "high": 2543.97, "low": 2527.59, "close": 2540.89, "volume": 3478500 },
+      { "open": 2539.02, "high": 2564.38, "low": 2529.73, "close": 2559.14, "volume": 3649600 },
+      { "open": 2557.8, "high": 2564.82, "low": 2541.5, "close": 2550.7, "volume": 2754000 },
+      { "open": 2549.01, "high": 2564.31, "low": 2543.7, "close": 2560.79, "volume": 3589100 },
+      { "open": 2558.8, "high": 2586.14, "low": 2556.2, "close": 2579.02, "volume": 3135000 },
+      { "open": 2578.4, "high": 2604.3, "low": 2569.13, "close": 2597.93, "volume": 3713700 },
+      { "open": 2597.54, "high": 2605.67, "low": 2588.76, "close": 2596.43, "volume": 3024600 },
+      { "open": 2596.86, "high": 2613.05, "low": 2594.07, "close": 2603.77, "volume": 3101000 },
+      { "open": 2602.85, "high": 2622.21, "low": 2598.45, "close": 2618.44, "volume": 3195900 },
+      { "open": 2619.22, "high": 2627.57, "low": 2612.6, "close": 2619.76, "volume": 3741500 },
+      { "open": 2617.59, "high": 2628.93, "low": 2609.29, "close": 2622.83, "volume": 2844900 },
+      { "open": 2625.14, "high": 2638.42, "low": 2616.99, "close": 2630.72, "volume": 3183500 },
+      { "open": 2632.43, "high": 2637.14, "low": 2618.08, "close": 2622.63, "volume": 3211100 },
+      { "open": 2623.31, "high": 2625.25, "low": 2608.33, "close": 2616.43, "volume": 2674300 },
+      { "open": 2618.76, "high": 2621.7, "low": 2611.66, "close": 2618.3, "volume": 3157400 },
+      { "open": 2618.75, "high": 2622.97, "low": 2608.67, "close": 2612.29, "volume": 3348400 },
+      { "open": 2610.43, "high": 2617.41, "low": 2603.64, "close": 2606.13, "volume": 3702900 },
+      { "open": 2605.47, "high": 2611.02, "low": 2587.25, "close": 2587.25, "volume": 3064800 }
+    ],
+    "turns": [
+      { "open": 2587.25, "high": 2594.7, "low": 2581.78, "close": 2590, "volume": 3798800,
+        "news": [
+          { "id": "tr-inv-01-t0-n1", "text": "제조업 경기 지표가 기준선 아래로 내려갔습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2570, "high": 2575.75, "low": 2506.39, "close": 2512.3, "volume": 4149100,
+        "news": [
+          { "id": "tr-inv-01-t1-n1", "text": "고용 지표가 예상보다 좋게 나왔습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2533.77, "high": 2581.72, "low": 2517.51, "close": 2575.11, "volume": 4028700,
+        "news": [
+          { "id": "tr-inv-01-t2-n1", "text": "금리가 더 오를 수 있다는 전망이 나왔습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2537.01, "high": 2548.09, "low": 2461.22, "close": 2472.11, "volume": 5204700,
+        "news": [
+          { "id": "tr-inv-01-t3-n1", "text": "시장 참여자들의 의견이 엇갈리고 있습니다.", "signal": "uncertain" }
+        ]
+      },
+      { "open": 2454.75, "high": 2463.9, "low": 2414.15, "close": 2422.67, "volume": 4357500,
+        "news": [
+          { "id": "tr-inv-01-t4-n1", "text": "경기가 둔화될 수 있다는 우려가 커지고 있습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2445.59, "high": 2507.49, "low": 2436.18, "close": 2495.35, "volume": 4878600, "news": [] }
+    ]
+  },
+  "variation": { "min": 0.8, "max": 1.2 }
+}

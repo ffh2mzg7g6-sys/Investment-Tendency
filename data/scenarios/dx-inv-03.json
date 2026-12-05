@@ -1,0 +1,66 @@
+{
+  "scenarioId": "dx-inv-03",
+  "scenarioVersion": 1,
+  "scenarioType": "inverse",
+  "pool": "diagnosis",
+  "title": "3분기 말 지수 시장",
+  "description": "금리 결정을 전후로 크게 오르내리는 급등락장",
+  "difficulty": 3,
+  "pattern": "spike",
+  "assetName": "가상지수 인버스 상품",
+  "productType": "지수 -1배 인버스 상품",
+  "leverageMultiplier": -1,
+  "underlying": {
+    "preHistory": [
+      { "open": 2023.41, "high": 2032.72, "low": 2021.8, "close": 2028.21, "volume": 4046100 },
+      { "open": 2026, "high": 2050.94, "low": 2019.97, "close": 2044.97, "volume": 3909500 },
+      { "open": 2047.39, "high": 2051.34, "low": 2042.28, "close": 2045.18, "volume": 3811400 },
+      { "open": 2045.12, "high": 2061.87, "low": 2042.88, "close": 2054.69, "volume": 4419000 },
+      { "open": 2052.52, "high": 2060.3, "low": 2045.8, "close": 2053.22, "volume": 3131400 },
+      { "open": 2053.04, "high": 2060.4, "low": 2045.41, "close": 2053.75, "volume": 4273800 },
+      { "open": 2051.72, "high": 2062.12, "low": 2046.22, "close": 2058.34, "volume": 3709500 },
+      { "open": 2059.43, "high": 2067.41, "low": 2052.11, "close": 2061.89, "volume": 3800900 },
+      { "open": 2062.31, "high": 2070.15, "low": 2045.69, "close": 2047.99, "volume": 4444900 },
+      { "open": 2048.68, "high": 2069.2, "low": 2045.65, "close": 2064.23, "volume": 4413700 },
+      { "open": 2065.68, "high": 2072.01, "low": 2051.47, "close": 2057.24, "volume": 3484700 },
+      { "open": 2059.13, "high": 2066.78, "low": 2052.11, "close": 2057.05, "volume": 2943100 },
+      { "open": 2055.04, "high": 2065.07, "low": 2049.78, "close": 2062.53, "volume": 3433700 },
+      { "open": 2060.09, "high": 2069.94, "low": 2056.23, "close": 2062.36, "volume": 4011300 },
+      { "open": 2061.86, "high": 2068.14, "low": 2055.5, "close": 2065.06, "volume": 4026100 },
+      { "open": 2066.93, "high": 2071.25, "low": 2062.05, "close": 2063.88, "volume": 4352100 },
+      { "open": 2062.56, "high": 2067.28, "low": 2045.3, "close": 2053.09, "volume": 4508100 },
+      { "open": 2053.14, "high": 2059, "low": 2045.61, "close": 2048.44, "volume": 2942000 },
+      { "open": 2046.38, "high": 2049.35, "low": 2037.51, "close": 2042.51, "volume": 3361200 },
+      { "open": 2043.76, "high": 2051.18, "low": 2040.03, "close": 2042.95, "volume": 3847500 }
+    ],
+    "turns": [
+      { "open": 2042.95, "high": 2054.49, "low": 2037.14, "close": 2050, "volume": 4336100,
+        "news": [
+          { "id": "dx-inv-03-t0-n1", "text": "고용 지표가 예상보다 좋게 나왔습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2074.6, "high": 2160.68, "low": 2068.01, "close": 2152.5, "volume": 5730600,
+        "news": [
+          { "id": "dx-inv-03-t1-n1", "text": "중앙은행의 금리 결정 발표를 앞두고 있습니다.", "signal": "uncertain" }
+        ]
+      },
+      { "open": 2112.27, "high": 2128.89, "low": 1987.74, "close": 2001.82, "volume": 6634200,
+        "news": [
+          { "id": "dx-inv-03-t2-n1", "text": "물가 상승률이 예상보다 높게 나왔습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2042.03, "high": 2140.29, "low": 2038.15, "close": 2121.93, "volume": 5837600,
+        "news": [
+          { "id": "dx-inv-03-t3-n1", "text": "중앙은행이 금리를 내릴 수 있다는 기대가 커졌습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2073.9, "high": 2086.33, "low": 2000.65, "close": 2015.83, "volume": 5437900,
+        "news": [
+          { "id": "dx-inv-03-t4-n1", "text": "해외 시장의 가격 변동이 커지고 있습니다.", "signal": "uncertain" }
+        ]
+      },
+      { "open": 2034.78, "high": 2064.09, "low": 2026.05, "close": 2056.15, "volume": 5061400, "news": [] }
+    ]
+  },
+  "variation": { "min": 0.8, "max": 1.2 }
+}

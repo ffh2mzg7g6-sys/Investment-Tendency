@@ -1,0 +1,65 @@
+{
+  "scenarioId": "tr-stock-01",
+  "scenarioVersion": 1,
+  "scenarioType": "stock",
+  "pool": "training",
+  "title": "전자 기업 관찰 연습",
+  "description": "실적과 계약 소식이 이어지는 상승장. 중간 조정이 한 번 있다",
+  "difficulty": 1,
+  "pattern": "up",
+  "assetName": "가상 전자기업 I",
+  "productType": "개별 주식",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 28650, "high": 28805, "low": 28520, "close": 28579, "volume": 817200 },
+    { "open": 28562, "high": 28773, "low": 28465, "close": 28670, "volume": 847000 },
+    { "open": 28653, "high": 28840, "low": 28495, "close": 28801, "volume": 984100 },
+    { "open": 28772, "high": 28900, "low": 28646, "close": 28764, "volume": 755300 },
+    { "open": 28745, "high": 29044, "low": 28542, "close": 28913, "volume": 752900 },
+    { "open": 28939, "high": 29149, "low": 28601, "close": 28782, "volume": 735500 },
+    { "open": 28821, "high": 28910, "low": 28487, "close": 28580, "volume": 896500 },
+    { "open": 28536, "high": 28993, "low": 28356, "close": 28889, "volume": 889400 },
+    { "open": 28871, "high": 28946, "low": 28514, "close": 28667, "volume": 1065600 },
+    { "open": 28656, "high": 28830, "low": 28438, "close": 28507, "volume": 1032400 },
+    { "open": 28515, "high": 28700, "low": 28325, "close": 28387, "volume": 956900 },
+    { "open": 28426, "high": 28748, "low": 28351, "close": 28635, "volume": 844300 },
+    { "open": 28594, "high": 28997, "low": 28420, "close": 28906, "volume": 954300 },
+    { "open": 28942, "high": 29146, "low": 28576, "close": 28717, "volume": 804600 },
+    { "open": 28744, "high": 28958, "low": 28329, "close": 28538, "volume": 1037200 },
+    { "open": 28492, "high": 28690, "low": 28302, "close": 28631, "volume": 1040700 },
+    { "open": 28656, "high": 28845, "low": 28295, "close": 28376, "volume": 853000 },
+    { "open": 28348, "high": 28700, "low": 28305, "close": 28585, "volume": 1009400 },
+    { "open": 28560, "high": 28965, "low": 28519, "close": 28815, "volume": 747500 },
+    { "open": 28836, "high": 28916, "low": 28532, "close": 28755, "volume": 752500 }
+  ],
+  "turns": [
+    { "open": 28755, "high": 29153, "low": 28673, "close": 28900, "volume": 1008900,
+      "news": [
+        { "id": "tr-stock-01-t0-n1", "text": "분기 실적이 시장 예상보다 좋게 나왔습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 29539, "high": 30822, "low": 29120, "close": 30345, "volume": 1383900,
+      "news": [
+        { "id": "tr-stock-01-t1-n1", "text": "기업의 신규 공급 계약이 발표되었습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 29964, "high": 30049, "low": 28985, "close": 29131, "volume": 1177800,
+      "news": [
+        { "id": "tr-stock-01-t2-n1", "text": "증권사들이 이 기업의 목표 가격을 올렸습니다.", "signal": "positive" },
+        { "id": "tr-stock-01-t2-n2", "text": "주요 고객사와의 협력을 넓힌다는 소식이 전해졌습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 29749, "high": 31414, "low": 29512, "close": 30879, "volume": 1591200,
+      "news": [
+        { "id": "tr-stock-01-t3-n1", "text": "새 경영진이 선임되었다는 소식이 전해졌습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 30441, "high": 30627, "low": 28867, "close": 29335, "volume": 1477100,
+      "news": [
+        { "id": "tr-stock-01-t4-n1", "text": "기업이 자기 주식을 사들이겠다고 발표했습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 29957, "high": 31102, "low": 29703, "close": 30655, "volume": 1315500, "news": [] }
+  ],
+  "variation": { "min": 0.8, "max": 1.2 }
+}

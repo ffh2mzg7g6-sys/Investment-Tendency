@@ -1,0 +1,64 @@
+{
+  "scenarioId": "dx-vol-03",
+  "scenarioVersion": 1,
+  "scenarioType": "volatility",
+  "pool": "diagnosis",
+  "title": "신제품 발표를 앞둔 가전 기업",
+  "description": "신제품 기대로 오르다가 실적 발표에서 크게 무너지는 하락장",
+  "difficulty": 2,
+  "pattern": "down",
+  "assetName": "가상 가전기업 E",
+  "productType": "개별 주식",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 53588, "high": 53863, "low": 53200, "close": 53707, "volume": 775600 },
+    { "open": 53790, "high": 54532, "low": 53556, "close": 54364, "volume": 897400 },
+    { "open": 54365, "high": 54756, "low": 54061, "close": 54444, "volume": 825000 },
+    { "open": 54362, "high": 55256, "low": 54046, "close": 55115, "volume": 890000 },
+    { "open": 55146, "high": 55310, "low": 54892, "close": 55115, "volume": 819600 },
+    { "open": 55174, "high": 55521, "low": 54782, "close": 54939, "volume": 730700 },
+    { "open": 54860, "high": 55632, "low": 54447, "close": 55229, "volume": 894900 },
+    { "open": 55127, "high": 55865, "low": 54719, "close": 55485, "volume": 744600 },
+    { "open": 55444, "high": 56292, "low": 55126, "close": 56060, "volume": 692600 },
+    { "open": 55959, "high": 56859, "low": 55887, "close": 56453, "volume": 689300 },
+    { "open": 56444, "high": 56697, "low": 56149, "close": 56433, "volume": 661500 },
+    { "open": 56516, "high": 57315, "low": 56335, "close": 57220, "volume": 751000 },
+    { "open": 57310, "high": 57419, "low": 56702, "close": 56914, "volume": 721200 },
+    { "open": 56866, "high": 57202, "low": 56395, "close": 56626, "volume": 742600 },
+    { "open": 56665, "high": 56882, "low": 56315, "close": 56740, "volume": 668800 },
+    { "open": 56823, "high": 56988, "low": 56075, "close": 56221, "volume": 673100 },
+    { "open": 56325, "high": 57308, "low": 56019, "close": 56937, "volume": 809600 },
+    { "open": 56879, "high": 57244, "low": 56741, "close": 56867, "volume": 856800 },
+    { "open": 56901, "high": 57173, "low": 55968, "close": 56326, "volume": 895200 },
+    { "open": 56365, "high": 56841, "low": 56289, "close": 56837, "volume": 890600 }
+  ],
+  "turns": [
+    { "open": 56837, "high": 57054, "low": 56532, "close": 56700, "volume": 723600,
+      "news": [
+        { "id": "dx-vol-03-t0-n1", "text": "새 제품의 출시 일정이 공개되었습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 58377, "high": 60465, "low": 57742, "close": 60102, "volume": 1355700,
+      "news": [
+        { "id": "dx-vol-03-t1-n1", "text": "회사가 내일 실적 발표를 할 예정입니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 56911, "high": 58296, "low": 52383, "close": 52890, "volume": 1691700,
+      "news": [
+        { "id": "dx-vol-03-t2-n1", "text": "분기 실적이 시장 예상에 못 미쳤습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 54415, "high": 57556, "low": 54088, "close": 56592, "volume": 1438300,
+      "news": [
+        { "id": "dx-vol-03-t3-n1", "text": "주요 고객사의 주문이 줄었다는 소식이 전해졌습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 54996, "high": 55430, "low": 51247, "close": 51499, "volume": 1380600,
+      "news": [
+        { "id": "dx-vol-03-t4-n1", "text": "시장 참여자들의 의견이 엇갈리고 있습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 52265, "high": 54011, "low": 51804, "close": 53559, "volume": 1008800, "news": [] }
+  ],
+  "variation": { "min": 0.8, "max": 1.2 }
+}

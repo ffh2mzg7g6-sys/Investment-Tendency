@@ -1,0 +1,66 @@
+{
+  "scenarioId": "tr-lev-01",
+  "scenarioVersion": 1,
+  "scenarioType": "leverage",
+  "pool": "training",
+  "title": "추세 판단 연습 1",
+  "description": "해외 매도와 경기 우려로 내려가는 하락장",
+  "difficulty": 1,
+  "pattern": "down",
+  "assetName": "가상지수 2배 상품",
+  "productType": "지수 2배 레버리지 상품",
+  "leverageMultiplier": 2,
+  "underlying": {
+    "preHistory": [
+      { "open": 2302.32, "high": 2305.96, "low": 2300.74, "close": 2303.7, "volume": 2926500 },
+      { "open": 2303.16, "high": 2309.93, "low": 2296.46, "close": 2305.8, "volume": 2325300 },
+      { "open": 2305.53, "high": 2311.09, "low": 2290.11, "close": 2294.46, "volume": 3217900 },
+      { "open": 2294.74, "high": 2303.4, "low": 2277.65, "close": 2282.01, "volume": 3178100 },
+      { "open": 2281.76, "high": 2285.24, "low": 2278.79, "close": 2280.4, "volume": 2434500 },
+      { "open": 2278.4, "high": 2292.29, "low": 2270.26, "close": 2283.94, "volume": 2569300 },
+      { "open": 2283.01, "high": 2300.14, "low": 2276.07, "close": 2293.42, "volume": 3382100 },
+      { "open": 2293.29, "high": 2301.23, "low": 2283.76, "close": 2288.78, "volume": 3448600 },
+      { "open": 2287.42, "high": 2298.43, "low": 2279.43, "close": 2290.82, "volume": 2481500 },
+      { "open": 2290.44, "high": 2302.37, "low": 2284.43, "close": 2295.48, "volume": 2924100 },
+      { "open": 2295.54, "high": 2297.95, "low": 2283.53, "close": 2286.95, "volume": 2444200 },
+      { "open": 2286.82, "high": 2299.1, "low": 2285.1, "close": 2291.95, "volume": 2331000 },
+      { "open": 2292.47, "high": 2295.37, "low": 2274.95, "close": 2279.4, "volume": 3528300 },
+      { "open": 2278.12, "high": 2289.26, "low": 2271.65, "close": 2283.3, "volume": 3406900 },
+      { "open": 2283.61, "high": 2286.91, "low": 2268.24, "close": 2271.56, "volume": 3227100 },
+      { "open": 2269.75, "high": 2271.66, "low": 2260.49, "close": 2268.94, "volume": 3373000 },
+      { "open": 2267.31, "high": 2279.1, "low": 2258.72, "close": 2277.1, "volume": 2805200 },
+      { "open": 2278.48, "high": 2283.58, "low": 2263.46, "close": 2267.28, "volume": 2843800 },
+      { "open": 2267.08, "high": 2274.32, "low": 2251.35, "close": 2257.54, "volume": 2460600 },
+      { "open": 2257.86, "high": 2268.82, "low": 2253.91, "close": 2268.82, "volume": 2809000 }
+    ],
+    "turns": [
+      { "open": 2268.82, "high": 2279.37, "low": 2263.52, "close": 2270, "volume": 3459300,
+        "news": [
+          { "id": "tr-lev-01-t0-n1", "text": "해외 투자자들의 매도가 이어지고 있습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2250.67, "high": 2254.05, "low": 2210.62, "close": 2213.25, "volume": 4226200,
+        "news": [
+          { "id": "tr-lev-01-t1-n1", "text": "경기가 둔화될 수 있다는 우려가 커지고 있습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2246.36, "high": 2294.34, "low": 2230.65, "close": 2290.71, "volume": 4453200,
+        "news": [
+          { "id": "tr-lev-01-t2-n1", "text": "수출 실적이 지난달보다 늘었다는 발표가 나왔습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2251.41, "high": 2255.21, "low": 2185.58, "close": 2199.08, "volume": 4550200,
+        "news": [
+          { "id": "tr-lev-01-t3-n1", "text": "소비 심리 지표가 좋아졌습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2212.38, "high": 2279.61, "low": 2206.57, "close": 2265.05, "volume": 3937000,
+        "news": [
+          { "id": "tr-lev-01-t4-n1", "text": "제조업 경기 지표가 기준선 아래로 내려갔습니다.", "signal": "negative" }
+        ]
+      },
+      { "open": 2249.99, "high": 2254.03, "low": 2191.12, "close": 2197.1, "volume": 3962800, "news": [] }
+    ]
+  },
+  "variation": { "min": 0.8, "max": 1.2 }
+}

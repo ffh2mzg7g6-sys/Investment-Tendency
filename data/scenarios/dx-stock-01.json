@@ -1,0 +1,65 @@
+{
+  "scenarioId": "dx-stock-01",
+  "scenarioVersion": 1,
+  "scenarioType": "stock",
+  "pool": "diagnosis",
+  "title": "부품 기업의 발표 주간",
+  "description": "계약·실적 호재로 오르다 마지막 턴에 호재 뉴스에도 밀리는 상승장",
+  "difficulty": 1,
+  "pattern": "up",
+  "assetName": "가상 부품기업 A",
+  "productType": "개별 주식",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 24451, "high": 24678, "low": 24285, "close": 24578, "volume": 668500 },
+    { "open": 24572, "high": 24866, "low": 24442, "close": 24689, "volume": 889500 },
+    { "open": 24651, "high": 24706, "low": 24339, "close": 24451, "volume": 730300 },
+    { "open": 24407, "high": 24457, "low": 24284, "close": 24342, "volume": 855200 },
+    { "open": 24301, "high": 24617, "low": 24247, "close": 24518, "volume": 976800 },
+    { "open": 24542, "high": 24692, "low": 24298, "close": 24363, "volume": 766800 },
+    { "open": 24361, "high": 24415, "low": 24039, "close": 24113, "volume": 987500 },
+    { "open": 24122, "high": 24220, "low": 24002, "close": 24089, "volume": 932900 },
+    { "open": 24112, "high": 24271, "low": 23733, "close": 23859, "volume": 716700 },
+    { "open": 23866, "high": 24030, "low": 23574, "close": 23660, "volume": 817600 },
+    { "open": 23636, "high": 23751, "low": 23508, "close": 23670, "volume": 670200 },
+    { "open": 23682, "high": 24001, "low": 23534, "close": 23954, "volume": 724100 },
+    { "open": 23922, "high": 24096, "low": 23801, "close": 23964, "volume": 856000 },
+    { "open": 23942, "high": 24343, "low": 23804, "close": 24205, "volume": 880800 },
+    { "open": 24234, "high": 24402, "low": 24051, "close": 24211, "volume": 679200 },
+    { "open": 24222, "high": 24339, "low": 23977, "close": 24038, "volume": 865000 },
+    { "open": 24025, "high": 24082, "low": 23840, "close": 23954, "volume": 802600 },
+    { "open": 23993, "high": 24408, "low": 23938, "close": 24292, "volume": 974600 },
+    { "open": 24263, "high": 24602, "low": 24220, "close": 24416, "volume": 867400 },
+    { "open": 24405, "high": 24710, "low": 24357, "close": 24608, "volume": 875400 }
+  ],
+  "turns": [
+    { "open": 24608, "high": 24754, "low": 24335, "close": 24500, "volume": 926100,
+      "news": [
+        { "id": "dx-stock-01-t0-n1", "text": "기업의 신규 공급 계약이 발표되었습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 25162, "high": 26403, "low": 24857, "close": 25970, "volume": 1254900,
+      "news": [
+        { "id": "dx-stock-01-t1-n1", "text": "최근 많이 오른 만큼 이익을 챙기려는 매도 주문이 나오고 있습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 25461, "high": 25663, "low": 24558, "close": 24801, "volume": 1213900,
+      "news": [
+        { "id": "dx-stock-01-t2-n1", "text": "분기 실적이 시장 예상보다 좋게 나왔습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 25243, "high": 26660, "low": 24981, "close": 26537, "volume": 1439700,
+      "news": [
+        { "id": "dx-stock-01-t3-n1", "text": "거래량이 평소보다 크게 늘었습니다.", "signal": "uncertain" },
+        { "id": "dx-stock-01-t3-n2", "text": "증권사들이 이 기업의 목표 가격을 올렸습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 26856, "high": 27582, "low": 26624, "close": 27333, "volume": 1099700,
+      "news": [
+        { "id": "dx-stock-01-t4-n1", "text": "주요 고객사와의 협력을 넓힌다는 소식이 전해졌습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 26890, "high": 27067, "low": 25725, "close": 25966, "volume": 1226600, "news": [] }
+  ],
+  "variation": { "min": 0.8, "max": 1.2 }
+}

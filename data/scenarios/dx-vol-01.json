@@ -1,0 +1,66 @@
+{
+  "scenarioId": "dx-vol-01",
+  "scenarioVersion": 1,
+  "scenarioType": "volatility",
+  "pool": "diagnosis",
+  "title": "실적 발표를 앞둔 게임 기업",
+  "description": "실적 발표 직후 급등했다가 곧바로 급락하는 이벤트 급등락장",
+  "difficulty": 2,
+  "pattern": "spike",
+  "assetName": "가상 게임기업 D",
+  "productType": "개별 주식",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 34454, "high": 34716, "low": 34381, "close": 34541, "volume": 931800 },
+    { "open": 34570, "high": 34956, "low": 34340, "close": 34731, "volume": 994900 },
+    { "open": 34800, "high": 34907, "low": 34353, "close": 34554, "volume": 1178900 },
+    { "open": 34586, "high": 34801, "low": 34217, "close": 34355, "volume": 1077500 },
+    { "open": 34408, "high": 34620, "low": 33994, "close": 34216, "volume": 1137000 },
+    { "open": 34282, "high": 34600, "low": 34030, "close": 34370, "volume": 1321500 },
+    { "open": 34347, "high": 34581, "low": 33877, "close": 34124, "volume": 1354800 },
+    { "open": 34123, "high": 34273, "low": 34073, "close": 34203, "volume": 1026400 },
+    { "open": 34188, "high": 34696, "low": 34094, "close": 34588, "volume": 1003100 },
+    { "open": 34556, "high": 34737, "low": 34050, "close": 34104, "volume": 1436000 },
+    { "open": 34055, "high": 34613, "low": 33977, "close": 34449, "volume": 1182800 },
+    { "open": 34391, "high": 34666, "low": 34313, "close": 34502, "volume": 943400 },
+    { "open": 34540, "high": 34679, "low": 34402, "close": 34472, "volume": 990700 },
+    { "open": 34478, "high": 34586, "low": 34112, "close": 34157, "volume": 1126900 },
+    { "open": 34169, "high": 34803, "low": 34051, "close": 34560, "volume": 1244200 },
+    { "open": 34584, "high": 34707, "low": 34289, "close": 34337, "volume": 1341200 },
+    { "open": 34379, "high": 34573, "low": 33732, "close": 33979, "volume": 1313600 },
+    { "open": 34020, "high": 34632, "low": 33837, "close": 34389, "volume": 1330000 },
+    { "open": 34338, "high": 34485, "low": 33852, "close": 33990, "volume": 1081100 },
+    { "open": 34034, "high": 34338, "low": 33823, "close": 33874, "volume": 1045500 }
+  ],
+  "turns": [
+    { "open": 33874, "high": 34048, "low": 33504, "close": 33800, "volume": 1296700,
+      "news": [
+        { "id": "dx-vol-01-t0-n1", "text": "회사가 내일 실적 발표를 할 예정입니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 33944, "high": 34706, "low": 33671, "close": 34476, "volume": 1541100,
+      "news": [
+        { "id": "dx-vol-01-t1-n1", "text": "분기 실적이 시장 예상보다 좋게 나왔습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 35647, "high": 40866, "low": 34855, "close": 39647, "volume": 2914200,
+      "news": [
+        { "id": "dx-vol-01-t2-n1", "text": "최근 많이 오른 만큼 이익을 챙기려는 매도 주문이 나오고 있습니다.", "signal": "negative" },
+        { "id": "dx-vol-01-t2-n2", "text": "거래량이 평소보다 크게 늘었습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 36869, "high": 37593, "low": 31465, "close": 32511, "volume": 3159800,
+      "news": [
+        { "id": "dx-vol-01-t3-n1", "text": "증권사들이 이 기업의 목표 가격을 올렸습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 33584, "high": 34991, "low": 32990, "close": 34787, "volume": 2078800,
+      "news": [
+        { "id": "dx-vol-01-t4-n1", "text": "거래량이 평소보다 크게 늘었습니다.", "signal": "uncertain" },
+        { "id": "dx-vol-01-t4-n2", "text": "주요 고객사와의 협력을 넓힌다는 소식이 전해졌습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 34439, "high": 34606, "low": 33084, "close": 33396, "volume": 1678100, "news": [] }
+  ],
+  "variation": { "min": 0.8, "max": 1.2 }
+}

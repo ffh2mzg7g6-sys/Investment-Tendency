@@ -1,0 +1,65 @@
+{
+  "scenarioId": "ch-05",
+  "scenarioVersion": 1,
+  "scenarioType": "stock",
+  "pool": "challenge",
+  "title": "조선 기업의 한 주",
+  "description": "수주 발표에 급등한 뒤 차익 매물로 밀리고 다시 출렁이는 급등락장",
+  "difficulty": 2,
+  "pattern": "spike",
+  "assetName": "가상 조선기업 H",
+  "productType": "개별 주식",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 15962, "high": 16026, "low": 15882, "close": 15957, "volume": 909600 },
+    { "open": 15971, "high": 16068, "low": 15853, "close": 15905, "volume": 840400 },
+    { "open": 15929, "high": 15955, "low": 15756, "close": 15834, "volume": 1237100 },
+    { "open": 15828, "high": 15965, "low": 15743, "close": 15935, "volume": 1222400 },
+    { "open": 15921, "high": 15979, "low": 15704, "close": 15805, "volume": 951000 },
+    { "open": 15797, "high": 15894, "low": 15565, "close": 15678, "volume": 1053900 },
+    { "open": 15662, "high": 15954, "low": 15599, "close": 15838, "volume": 886200 },
+    { "open": 15867, "high": 15921, "low": 15606, "close": 15644, "volume": 1186100 },
+    { "open": 15638, "high": 15761, "low": 15521, "close": 15691, "volume": 1023800 },
+    { "open": 15687, "high": 15796, "low": 15539, "close": 15561, "volume": 1006500 },
+    { "open": 15574, "high": 15628, "low": 15416, "close": 15440, "volume": 959000 },
+    { "open": 15448, "high": 15679, "low": 15408, "close": 15638, "volume": 1295300 },
+    { "open": 15667, "high": 15803, "low": 15637, "close": 15769, "volume": 925400 },
+    { "open": 15794, "high": 15892, "low": 15691, "close": 15786, "volume": 1181400 },
+    { "open": 15765, "high": 15833, "low": 15575, "close": 15673, "volume": 930800 },
+    { "open": 15701, "high": 15899, "low": 15586, "close": 15780, "volume": 1068200 },
+    { "open": 15772, "high": 15802, "low": 15674, "close": 15764, "volume": 849500 },
+    { "open": 15777, "high": 15858, "low": 15627, "close": 15736, "volume": 848600 },
+    { "open": 15747, "high": 15793, "low": 15682, "close": 15765, "volume": 979200 },
+    { "open": 15781, "high": 15895, "low": 15627, "close": 15895, "volume": 861200 }
+  ],
+  "turns": [
+    { "open": 15895, "high": 15987, "low": 15762, "close": 15800, "volume": 1219600,
+      "news": [
+        { "id": "ch-05-t0-n1", "text": "기업의 신규 공급 계약이 발표되었습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 16548, "high": 17870, "low": 16123, "close": 17696, "volume": 2289100,
+      "news": [
+        { "id": "ch-05-t1-n1", "text": "최근 많이 오른 만큼 이익을 챙기려는 매도 주문이 나오고 있습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 17060, "high": 17286, "low": 16098, "close": 16280, "volume": 1962600,
+      "news": [
+        { "id": "ch-05-t2-n1", "text": "증권사들이 이 기업의 목표 가격을 올렸습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 16097, "high": 16266, "low": 15226, "close": 15466, "volume": 1722700,
+      "news": [
+        { "id": "ch-05-t3-n1", "text": "주요 고객사의 주문이 줄었다는 소식이 전해졌습니다.", "signal": "negative" },
+        { "id": "ch-05-t3-n2", "text": "거래량이 평소보다 크게 늘었습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 15958, "high": 17311, "low": 15845, "close": 17013, "volume": 2189600,
+      "news": [
+        { "id": "ch-05-t4-n1", "text": "관련 업종 전체의 거래가 활발해졌습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 16524, "high": 16782, "low": 15820, "close": 15992, "volume": 1858900, "news": [] }
+  ],
+  "variation": { "min": 0.8, "max": 1.2 }
+}

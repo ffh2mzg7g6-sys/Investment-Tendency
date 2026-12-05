@@ -1,0 +1,64 @@
+{
+  "scenarioId": "tr-vol-01",
+  "scenarioVersion": 1,
+  "scenarioType": "volatility",
+  "pool": "training",
+  "title": "타이밍 연습 1",
+  "description": "실적 발표 전후로 급락·급등이 이어지는 급등락장",
+  "difficulty": 3,
+  "pattern": "spike",
+  "assetName": "가상 반도체기업 K",
+  "productType": "개별 주식",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 43964, "high": 44217, "low": 43562, "close": 43786, "volume": 1171200 },
+    { "open": 43743, "high": 44217, "low": 43472, "close": 43929, "volume": 1153300 },
+    { "open": 44023, "high": 44463, "low": 43848, "close": 44264, "volume": 1144900 },
+    { "open": 44187, "high": 44290, "low": 43489, "close": 43601, "volume": 1613400 },
+    { "open": 43548, "high": 43767, "low": 43064, "close": 43325, "volume": 1487600 },
+    { "open": 43280, "high": 43825, "low": 43086, "close": 43529, "volume": 1125600 },
+    { "open": 43601, "high": 44058, "low": 43484, "close": 43814, "volume": 1254800 },
+    { "open": 43722, "high": 44051, "low": 43435, "close": 43566, "volume": 1217000 },
+    { "open": 43631, "high": 43690, "low": 43149, "close": 43368, "volume": 1529400 },
+    { "open": 43352, "high": 43603, "low": 43295, "close": 43374, "volume": 1007900 },
+    { "open": 43393, "high": 43623, "low": 43200, "close": 43565, "volume": 1284000 },
+    { "open": 43491, "high": 44256, "low": 43295, "close": 43978, "volume": 1577100 },
+    { "open": 44039, "high": 44422, "low": 43901, "close": 44292, "volume": 1483500 },
+    { "open": 44356, "high": 44640, "low": 43526, "close": 43734, "volume": 1457400 },
+    { "open": 43752, "high": 44330, "low": 43498, "close": 44270, "volume": 1231800 },
+    { "open": 44227, "high": 44485, "low": 43569, "close": 43713, "volume": 1606300 },
+    { "open": 43724, "high": 44604, "low": 43665, "close": 44296, "volume": 1583300 },
+    { "open": 44306, "high": 44381, "low": 44027, "close": 44229, "volume": 1016000 },
+    { "open": 44268, "high": 44424, "low": 43937, "close": 44315, "volume": 1074100 },
+    { "open": 44318, "high": 44582, "low": 44092, "close": 44576, "volume": 1332500 }
+  ],
+  "turns": [
+    { "open": 44576, "high": 44872, "low": 44004, "close": 44300, "volume": 1458500,
+      "news": [
+        { "id": "tr-vol-01-t0-n1", "text": "회사가 내일 실적 발표를 할 예정입니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 41668, "high": 42765, "low": 38025, "close": 38984, "volume": 2842200,
+      "news": [
+        { "id": "tr-vol-01-t1-n1", "text": "분기 실적이 시장 예상에 못 미쳤습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 42064, "high": 45699, "low": 40889, "close": 45221, "volume": 3425400,
+      "news": [
+        { "id": "tr-vol-01-t2-n1", "text": "증권사들이 이 기업의 목표 가격을 올렸습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 44704, "high": 45418, "low": 42534, "close": 42960, "volume": 1889000,
+      "news": [
+        { "id": "tr-vol-01-t3-n1", "text": "거래량이 평소보다 크게 늘었습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 44494, "high": 47083, "low": 44118, "close": 46826, "volume": 2708300,
+      "news": [
+        { "id": "tr-vol-01-t4-n1", "text": "기업이 자기 주식을 사들이겠다고 발표했습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 45796, "high": 46779, "low": 41749, "close": 42143, "volume": 2857500, "news": [] }
+  ],
+  "variation": { "min": 0.8, "max": 1.2 }
+}

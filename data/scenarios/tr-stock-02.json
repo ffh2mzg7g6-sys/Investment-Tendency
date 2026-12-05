@@ -1,0 +1,64 @@
+{
+  "scenarioId": "tr-stock-02",
+  "scenarioVersion": 1,
+  "scenarioType": "stock",
+  "pool": "training",
+  "title": "유통 기업 관찰 연습",
+  "description": "오르다가 고점을 찍고 꺾이는 반전장",
+  "difficulty": 2,
+  "pattern": "reversal",
+  "assetName": "가상 유통기업 J",
+  "productType": "개별 주식",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 35261, "high": 35397, "low": 34923, "close": 35117, "volume": 501700 },
+    { "open": 35108, "high": 35561, "low": 35022, "close": 35371, "volume": 602200 },
+    { "open": 35391, "high": 35548, "low": 35050, "close": 35197, "volume": 615800 },
+    { "open": 35198, "high": 35347, "low": 34958, "close": 35081, "volume": 653100 },
+    { "open": 35100, "high": 35550, "low": 35022, "close": 35500, "volume": 613600 },
+    { "open": 35458, "high": 36014, "low": 35378, "close": 35905, "volume": 706700 },
+    { "open": 35941, "high": 36009, "low": 35619, "close": 35746, "volume": 561700 },
+    { "open": 35694, "high": 35924, "low": 35550, "close": 35659, "volume": 558000 },
+    { "open": 35657, "high": 35880, "low": 35236, "close": 35375, "volume": 685000 },
+    { "open": 35432, "high": 35516, "low": 35057, "close": 35260, "volume": 563600 },
+    { "open": 35296, "high": 35415, "low": 35100, "close": 35347, "volume": 566500 },
+    { "open": 35324, "high": 35390, "low": 35267, "close": 35314, "volume": 532200 },
+    { "open": 35366, "high": 35876, "low": 35207, "close": 35660, "volume": 515100 },
+    { "open": 35688, "high": 35847, "low": 35239, "close": 35387, "volume": 597000 },
+    { "open": 35337, "high": 35700, "low": 35140, "close": 35603, "volume": 712000 },
+    { "open": 35618, "high": 35670, "low": 35496, "close": 35559, "volume": 672200 },
+    { "open": 35602, "high": 36069, "low": 35420, "close": 35926, "volume": 724600 },
+    { "open": 35923, "high": 36157, "low": 35767, "close": 35843, "volume": 548000 },
+    { "open": 35848, "high": 36199, "low": 35666, "close": 36104, "volume": 718900 },
+    { "open": 36155, "high": 36532, "low": 35900, "close": 36532, "volume": 659200 }
+  ],
+  "turns": [
+    { "open": 36532, "high": 36677, "low": 36320, "close": 36400, "volume": 703400,
+      "news": [
+        { "id": "tr-stock-02-t0-n1", "text": "기업이 자기 주식을 사들이겠다고 발표했습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 37062, "high": 38784, "low": 36560, "close": 38584, "volume": 987000,
+      "news": [
+        { "id": "tr-stock-02-t1-n1", "text": "관련 업종 전체의 거래가 활발해졌습니다.", "signal": "uncertain" }
+      ]
+    },
+    { "open": 38864, "high": 40675, "low": 38487, "close": 40127, "volume": 842000,
+      "news": [
+        { "id": "tr-stock-02-t2-n1", "text": "대주주가 보유 주식 일부를 팔았다는 공시가 나왔습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 39191, "high": 39656, "low": 36511, "close": 36917, "volume": 1103600,
+      "news": [
+        { "id": "tr-stock-02-t3-n1", "text": "새 제품의 출시 일정이 공개되었습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 36402, "high": 36611, "low": 34708, "close": 35071, "volume": 1031400,
+      "news": [
+        { "id": "tr-stock-02-t4-n1", "text": "주요 고객사의 주문이 줄었다는 소식이 전해졌습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 35296, "high": 36064, "low": 35074, "close": 35772, "volume": 821000, "news": [] }
+  ],
+  "variation": { "min": 0.8, "max": 1.2 }
+}

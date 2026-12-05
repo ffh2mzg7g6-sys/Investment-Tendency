@@ -1,0 +1,66 @@
+{
+  "scenarioId": "dx-lev-01",
+  "scenarioVersion": 1,
+  "scenarioType": "leverage",
+  "pool": "diagnosis",
+  "title": "봄철 지수 시장",
+  "description": "경기 회복 기대로 오르는 추세장. 중간에 한 번 크게 밀린다",
+  "difficulty": 1,
+  "pattern": "up",
+  "assetName": "가상지수 2배 상품",
+  "productType": "지수 2배 레버리지 상품",
+  "leverageMultiplier": 2,
+  "underlying": {
+    "preHistory": [
+      { "open": 2119.52, "high": 2126, "low": 2114.99, "close": 2118.72, "volume": 2795200 },
+      { "open": 2120.53, "high": 2124.51, "low": 2106.02, "close": 2108.51, "volume": 3217200 },
+      { "open": 2107.39, "high": 2121.98, "low": 2104.04, "close": 2118.61, "volume": 3732900 },
+      { "open": 2118, "high": 2121.03, "low": 2110.1, "close": 2111.62, "volume": 3544500 },
+      { "open": 2110.02, "high": 2124.97, "low": 2102.61, "close": 2118.89, "volume": 3461500 },
+      { "open": 2119.64, "high": 2122.59, "low": 2111.82, "close": 2117.5, "volume": 3700600 },
+      { "open": 2117.25, "high": 2127.44, "low": 2115.14, "close": 2122.26, "volume": 3465100 },
+      { "open": 2123.18, "high": 2128.12, "low": 2116.9, "close": 2122.63, "volume": 3325100 },
+      { "open": 2122.64, "high": 2129.44, "low": 2109.44, "close": 2112.19, "volume": 3001300 },
+      { "open": 2111.92, "high": 2114.84, "low": 2107.75, "close": 2109.41, "volume": 3771500 },
+      { "open": 2108, "high": 2110.58, "low": 2093.18, "close": 2100.52, "volume": 3560000 },
+      { "open": 2099.65, "high": 2101.54, "low": 2092.73, "close": 2098.07, "volume": 2989200 },
+      { "open": 2096.62, "high": 2120.42, "low": 2089.95, "close": 2112.55, "volume": 3325700 },
+      { "open": 2112.18, "high": 2133.08, "low": 2108.37, "close": 2125.21, "volume": 3687500 },
+      { "open": 2125.21, "high": 2143.4, "low": 2123.66, "close": 2139.97, "volume": 3786600 },
+      { "open": 2138.89, "high": 2159.44, "low": 2137.31, "close": 2154.2, "volume": 2761500 },
+      { "open": 2153.22, "high": 2164.95, "low": 2148.41, "close": 2158.55, "volume": 3883200 },
+      { "open": 2160.31, "high": 2165.04, "low": 2152.72, "close": 2159.68, "volume": 3163200 },
+      { "open": 2159.12, "high": 2168.72, "low": 2151.2, "close": 2162.52, "volume": 3287300 },
+      { "open": 2162.04, "high": 2169.53, "low": 2150.79, "close": 2150.79, "volume": 3454800 }
+    ],
+    "turns": [
+      { "open": 2150.79, "high": 2155.75, "low": 2141.04, "close": 2150, "volume": 3500900,
+        "news": [
+          { "id": "dx-lev-01-t0-n1", "text": "경기가 회복될 것이라는 기대감이 커지고 있습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2176.49, "high": 2226.08, "low": 2164.89, "close": 2214.5, "volume": 4444900,
+        "news": [
+          { "id": "dx-lev-01-t1-n1", "text": "고용 지표가 예상보다 좋게 나왔습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2225.28, "high": 2273.3, "low": 2222.83, "close": 2269.86, "volume": 4795400,
+        "news": [
+          { "id": "dx-lev-01-t2-n1", "text": "해외 투자자들의 매수가 이어지고 있습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2230.78, "high": 2244.05, "low": 2182.7, "close": 2190.41, "volume": 4866300,
+        "news": [
+          { "id": "dx-lev-01-t3-n1", "text": "중앙은행이 금리를 내릴 수 있다는 기대가 커졌습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2223.96, "high": 2295.52, "low": 2216.58, "close": 2278.03, "volume": 5404000,
+        "news": [
+          { "id": "dx-lev-01-t4-n1", "text": "수출 실적이 지난달보다 늘었다는 발표가 나왔습니다.", "signal": "positive" }
+        ]
+      },
+      { "open": 2260.34, "high": 2267.89, "low": 2220.19, "close": 2232.47, "volume": 4677700, "news": [] }
+    ]
+  },
+  "variation": { "min": 0.8, "max": 1.2 }
+}

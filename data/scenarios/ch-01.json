@@ -1,0 +1,64 @@
+{
+  "scenarioId": "ch-01",
+  "scenarioVersion": 1,
+  "scenarioType": "stock",
+  "pool": "challenge",
+  "title": "화학 기업의 한 주",
+  "description": "비용 부담과 소송 이슈로 내려가는 하락장. 중간 반등이 있다",
+  "difficulty": 2,
+  "pattern": "down",
+  "assetName": "가상 화학기업 F",
+  "productType": "개별 주식",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 46047, "high": 46490, "low": 45717, "close": 46281, "volume": 473600 },
+    { "open": 46252, "high": 46466, "low": 45925, "close": 46152, "volume": 530700 },
+    { "open": 46138, "high": 46481, "low": 45838, "close": 45977, "volume": 491800 },
+    { "open": 45984, "high": 46165, "low": 45827, "close": 46049, "volume": 501000 },
+    { "open": 46044, "high": 46681, "low": 45910, "close": 46366, "volume": 403100 },
+    { "open": 46395, "high": 46788, "low": 46215, "close": 46535, "volume": 437400 },
+    { "open": 46594, "high": 46923, "low": 46313, "close": 46837, "volume": 506900 },
+    { "open": 46854, "high": 46982, "low": 46485, "close": 46563, "volume": 546000 },
+    { "open": 46552, "high": 47149, "low": 46489, "close": 47008, "volume": 433500 },
+    { "open": 47018, "high": 47539, "low": 46935, "close": 47306, "volume": 409500 },
+    { "open": 47345, "high": 47869, "low": 47168, "close": 47808, "volume": 468800 },
+    { "open": 47760, "high": 48180, "low": 47519, "close": 47837, "volume": 486100 },
+    { "open": 47794, "high": 48421, "low": 47628, "close": 48262, "volume": 456800 },
+    { "open": 48209, "high": 48455, "low": 47929, "close": 48216, "volume": 553200 },
+    { "open": 48209, "high": 48367, "low": 47644, "close": 47838, "volume": 520400 },
+    { "open": 47915, "high": 48238, "low": 47257, "close": 47439, "volume": 548400 },
+    { "open": 47393, "high": 47632, "low": 46815, "close": 47127, "volume": 415800 },
+    { "open": 47119, "high": 47729, "low": 46782, "close": 47408, "volume": 395400 },
+    { "open": 47454, "high": 48031, "low": 47172, "close": 47804, "volume": 566000 },
+    { "open": 47763, "high": 47900, "low": 47559, "close": 47708, "volume": 513300 }
+  ],
+  "turns": [
+    { "open": 47708, "high": 48272, "low": 47271, "close": 47900, "volume": 458000,
+      "news": [
+        { "id": "ch-01-t0-n1", "text": "원자재 가격이 올라 비용 부담이 커질 수 있다는 분석이 나왔습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 46820, "high": 47434, "low": 45153, "close": 45505, "volume": 716700,
+      "news": [
+        { "id": "ch-01-t1-n1", "text": "기업이 자기 주식을 사들이겠다고 발표했습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 45992, "high": 48445, "low": 45277, "close": 48008, "volume": 820700,
+      "news": [
+        { "id": "ch-01-t2-n1", "text": "기업이 특허 관련 소송에 휘말렸다는 소식이 전해졌습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 46938, "high": 47532, "low": 44409, "close": 45128, "volume": 851800,
+      "news": [
+        { "id": "ch-01-t3-n1", "text": "주요 고객사의 주문이 줄었다는 소식이 전해졌습니다.", "signal": "negative" }
+      ]
+    },
+    { "open": 45899, "high": 47585, "low": 45275, "close": 46933, "volume": 677900,
+      "news": [
+        { "id": "ch-01-t4-n1", "text": "증권사들이 이 기업의 목표 가격을 올렸습니다.", "signal": "positive" }
+      ]
+    },
+    { "open": 46711, "high": 47180, "low": 45382, "close": 45525, "volume": 710100, "news": [] }
+  ],
+  "variation": { "min": 0.8, "max": 1.2 }
+}

@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/*
+ * 디자인 토큰 (SPEC 3장). 원본은 config/theme.ts의 cssVariables.
+ * 값을 바꿀 때는 두 곳을 함께 바꾼다. tests/config/theme.test.ts가 일치 여부를 검사한다.
+ * Tailwind 기본 색 팔레트는 지우고, 토큰 색만 쓰게 한다.
+ */
+@theme {
+  --color-*: initial;
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+
+  --color-white: #FFFFFF;
+  --color-primary: #3182F6;
+  --color-surface: #FFFFFF;
+  --color-surface-sub: #F4F6F8;
+  --color-fg: #191F28;
+  --color-fg-sub: #8B95A1;
+  --color-line: #E5E8EB;
+  --color-rise: #F04452;
+  --color-fall: #3182F6;
+
+  --color-blue: #3182F6;
+  --color-blue-tint: #E8F3FF;
+  --color-blue-band: #EEF5FF;
+  --color-blue-card: #F2F8FF;
+  --color-orange: #F08C00;
+  --color-orange-tint: #FFF3E0;
+  --color-orange-notice: #FFF8EC;
+  --color-green: #12A150;
+  --color-green-tint: #E5F7EE;
+  --color-purple: #7C5CE6;
+  --color-purple-tint: #F1EDFD;
+  --color-purple-lock: #F6F3FE;
+  --color-red: #F04452;
+  --color-red-tint: #FEECEE;
+
+  --color-gold: #FFC342;
+  --color-silver: #B0B8C1;
+  --color-bronze: #E0A26E;
+
+  --color-buy: #F04452;
+  --color-buy-fg: #FFFFFF;
+  --color-sell: #3182F6;
+  --color-sell-fg: #FFFFFF;
+  --color-hold: #F4F6F8;
+  --color-hold-fg: #191F28;
+
+  --radius-card: 16px;
+  --radius-card-lg: 20px;
+  --container-app: 480px;
+  --spacing-nav: 64px;
+  --spacing-touch: 44px;
+}
+
+/* 하단 네비 높이 + Safe Area 만큼 콘텐츠 아래 여백 */
+@utility pb-safe-nav {
+  padding-bottom: calc(var(--spacing-nav) + env(safe-area-inset-bottom));
+}
+
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}

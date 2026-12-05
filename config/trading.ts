@@ -19,6 +19,8 @@ export const tradingConfig = {
   sellHalfRatio: 0.5,
   /** 레버리지·인버스 기초지수의 1턴 변동폭 제한 (±25%) */
   maxIndexMovePerTurn: 0.25,
+  /** 레버리지·인버스 상품의 시작 가격: preHistory 첫 봉 종가 (원, PLAN D-2) */
+  leveragedProductBasePrice: 10_000,
   /** 다음 가격 공개 애니메이션 상한 (ms) */
   revealAnimationMaxMs: 500,
 } as const;

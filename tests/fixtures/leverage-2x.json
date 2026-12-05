@@ -1,0 +1,59 @@
+{
+  "scenarioId": "fixture-leverage-2x",
+  "scenarioVersion": 1,
+  "scenarioType": "leverage",
+  "pool": "training",
+  "title": "테스트용 레버리지",
+  "description": "엔진 테스트 픽스처. 복리 효과와 ±25% 제한을 확인한다",
+  "difficulty": 2,
+  "pattern": "reversal",
+  "assetName": "가상지수 2배",
+  "productType": "레버리지 ETF",
+  "leverageMultiplier": 2,
+  "underlying": {
+    "preHistory": [
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 120000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 98000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 134000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 101000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 87000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 120000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 98000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 134000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 101000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 87000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 120000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 98000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 134000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 101000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 87000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 120000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 98000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 134000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 101000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 87000 }
+    ],
+    "turns": [
+      { "open": 1000, "high": 1005, "low": 995, "close": 1000, "volume": 120000, "news": [ { "id": "fx-lev-n1", "text": "경기 회복 기대감이 커졌어요", "signal": "positive" }
+        ]
+      },
+      { "open": 1000, "high": 1105, "low": 995, "close": 1100, "volume": 98000, "news": [ { "id": "fx-lev-n2", "text": "금리 인하 기대가 이어지고 있어요", "signal": "positive" }
+        ]
+      },
+      { "open": 1100, "high": 1105, "low": 985, "close": 990, "volume": 134000, "news": [ { "id": "fx-lev-n3", "text": "수출 지표가 예상보다 좋았어요", "signal": "positive" }
+        ]
+      },
+      { "open": 990, "high": 1045, "low": 985, "close": 1040, "volume": 101000, "news": [ { "id": "fx-lev-n4", "text": "해외 시장 변동성이 커졌어요", "signal": "uncertain" }
+        ]
+      },
+      { "open": 1040, "high": 1045, "low": 723, "close": 728, "volume": 87000, "news": [ { "id": "fx-lev-n5", "text": "급락 이후 저가 매수세가 들어왔어요", "signal": "negative" }
+        ]
+      },
+      { "open": 728, "high": 769.4, "low": 723, "close": 764.4, "volume": 120000, "news": [] }
+    ]
+  },
+  "variation": {
+    "min": 1,
+    "max": 1
+  }
+}

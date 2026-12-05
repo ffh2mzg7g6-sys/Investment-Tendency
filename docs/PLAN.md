@@ -223,7 +223,7 @@ preHistory[0..19]  |  p0  p1  p2  p3  p4  p5      (p_i = turns[i])
 ### 5.2 타입
 
 ```ts
-type Action = "BUY_ALL" | "BUY_HALF" | "HOLD" | "SELL_HALF" | "SELL_ALL";
+type Action = "BUY_50" | "BUY_100" | "HOLD" | "SELL_50" | "SELL_ALL";
 type Portfolio = { cash: number; qty: number; avgPrice: number };      // 모두 정수 원·주 (avgPrice는 실수 허용)
 type Fill = { action: Action; qty: number; price: number; amount: number; fee: number };
 type TradeRecord = { /* SPEC 8장 "저장할 매매 데이터" 전 필드 */ };

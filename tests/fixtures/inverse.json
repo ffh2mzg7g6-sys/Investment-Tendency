@@ -1,0 +1,55 @@
+{
+  "scenarioId": "fixture-inverse",
+  "scenarioVersion": 1,
+  "scenarioType": "inverse",
+  "pool": "training",
+  "title": "테스트용 인버스",
+  "description": "엔진 테스트 픽스처. 지수가 내리면 상품이 오른다",
+  "difficulty": 2,
+  "pattern": "down",
+  "assetName": "가상지수 인버스",
+  "productType": "인버스 ETF",
+  "leverageMultiplier": -1,
+  "underlying": {
+    "preHistory": [
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 120000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 98000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 134000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 101000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 87000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 120000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 98000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 134000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 101000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 87000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 120000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 98000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 134000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 101000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 87000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 120000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 98000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 134000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 101000 },
+      { "open": 1000, "high": 1010, "low": 990, "close": 1000, "volume": 87000 }
+    ],
+    "turns": [
+      { "open": 1000, "high": 1005, "low": 995, "close": 1000, "volume": 120000, "news": [ { "id": "fx-inv-n1", "text": "주요국 증시가 약세를 보였어요", "signal": "negative" }
+        ]
+      },
+      { "open": 1000, "high": 1005, "low": 895, "close": 900, "volume": 98000, "news": [ { "id": "fx-inv-n2", "text": "소비 심리가 위축됐다는 조사가 나왔어요", "signal": "negative" }
+        ]
+      },
+      { "open": 900, "high": 955, "low": 895, "close": 950, "volume": 134000, "news": [ { "id": "fx-inv-n3", "text": "기업 실적 전망이 엇갈려요", "signal": "uncertain" }
+        ]
+      },
+      { "open": 950, "high": 1005, "low": 945, "close": 1000, "volume": 101000, "news": [ { "id": "fx-inv-n4", "text": "정책 지원 기대감이 커졌어요", "signal": "positive" }
+        ]
+      },
+      { "open": 1000, "high": 1005, "low": 795, "close": 800, "volume": 87000, "news": [ { "id": "fx-inv-n5", "text": "경기 둔화 우려가 이어져요", "signal": "negative" }
+        ]
+      },
+      { "open": 800, "high": 865, "low": 795, "close": 860, "volume": 120000, "news": [] }
+    ]
+  }
+}

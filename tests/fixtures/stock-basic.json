@@ -1,0 +1,58 @@
+{
+  "scenarioId": "fixture-stock-up",
+  "scenarioVersion": 1,
+  "scenarioType": "stock",
+  "pool": "training",
+  "title": "테스트용 개별 종목",
+  "description": "엔진 테스트 픽스처. 상승과 하락이 번갈아 나온다",
+  "difficulty": 1,
+  "pattern": "up",
+  "assetName": "가상전자",
+  "productType": "개별주",
+  "leverageMultiplier": 1,
+  "preHistory": [
+    { "open": 9150, "high": 9260, "low": 9090, "close": 9200, "volume": 120000 },
+    { "open": 9200, "high": 9360, "low": 9140, "close": 9300, "volume": 98000 },
+    { "open": 9300, "high": 9360, "low": 9190, "close": 9250, "volume": 134000 },
+    { "open": 9250, "high": 9460, "low": 9190, "close": 9400, "volume": 101000 },
+    { "open": 9400, "high": 9460, "low": 9290, "close": 9350, "volume": 87000 },
+    { "open": 9350, "high": 9560, "low": 9290, "close": 9500, "volume": 120000 },
+    { "open": 9500, "high": 9560, "low": 9390, "close": 9450, "volume": 98000 },
+    { "open": 9450, "high": 9660, "low": 9390, "close": 9600, "volume": 134000 },
+    { "open": 9600, "high": 9660, "low": 9490, "close": 9550, "volume": 101000 },
+    { "open": 9550, "high": 9760, "low": 9490, "close": 9700, "volume": 87000 },
+    { "open": 9700, "high": 9760, "low": 9590, "close": 9650, "volume": 120000 },
+    { "open": 9650, "high": 9860, "low": 9590, "close": 9800, "volume": 98000 },
+    { "open": 9800, "high": 9860, "low": 9690, "close": 9750, "volume": 134000 },
+    { "open": 9750, "high": 9960, "low": 9690, "close": 9900, "volume": 101000 },
+    { "open": 9900, "high": 9960, "low": 9790, "close": 9850, "volume": 87000 },
+    { "open": 9850, "high": 10010, "low": 9790, "close": 9950, "volume": 120000 },
+    { "open": 9950, "high": 10010, "low": 9840, "close": 9900, "volume": 98000 },
+    { "open": 9900, "high": 10110, "low": 9840, "close": 10050, "volume": 134000 },
+    { "open": 10050, "high": 10110, "low": 9890, "close": 9950, "volume": 101000 },
+    { "open": 9950, "high": 10060, "low": 9890, "close": 10000, "volume": 87000 }
+  ],
+  "turns": [
+    { "open": 9980, "high": 10080, "low": 9900, "close": 10000, "volume": 120000, "news": [ { "id": "fx-stock-n1", "text": "신제품 출시 소식이 전해졌어요", "signal": "positive" }
+      ]
+    },
+    { "open": 10000, "high": 10580, "low": 9920, "close": 10500, "volume": 98000, "news": [ { "id": "fx-stock-n2", "text": "주요 고객사 계약 확대 기대감이 커졌어요", "signal": "positive" },
+        {
+          "id": "fx-stock-n3",
+          "text": "업계 전반의 수요 전망이 엇갈려요",
+          "signal": "uncertain"
+        }
+      ]
+    },
+    { "open": 10500, "high": 10580, "low": 10120, "close": 10200, "volume": 134000, "news": [ { "id": "fx-stock-n4", "text": "원재료 가격이 올랐다는 소식이에요", "signal": "negative" }
+      ]
+    },
+    { "open": 10200, "high": 10880, "low": 10120, "close": 10800, "volume": 101000, "news": [ { "id": "fx-stock-n5", "text": "경쟁사가 비슷한 제품을 내놓았어요", "signal": "negative" }
+      ]
+    },
+    { "open": 10800, "high": 10880, "low": 10220, "close": 10300, "volume": 87000, "news": [ { "id": "fx-stock-n6", "text": "실적 발표를 앞두고 관망세가 이어져요", "signal": "uncertain" }
+      ]
+    },
+    { "open": 10300, "high": 11080, "low": 10220, "close": 11000, "volume": 120000, "news": [] }
+  ]
+}
